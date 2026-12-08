@@ -10,7 +10,7 @@
 <text x='24.0' y='82.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v1</text>
 <text x='110.0' y='82.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>2026-11-22 15:50</text>
 <text x='230.0' y='82.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Harness locked; scripted sanity</text>
-<text x='560.0' y='82.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>CTFT fails v1 G0.1 (does not repair partner errors) → expectation error</text>
+<text x='560.0' y='82.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>CTFT itself fails the first G0.1 (it does not repair partner errors); criterion corrected</text>
 <rect x='16.0' y='114.0' width='948.0' height='44.0' rx='4' fill='#f6f6f4' stroke='none' stroke-width='1'/>
 <text x='24.0' y='132.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v2 / v2.1</text>
 <text x='110.0' y='132.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>16:02 / 16:07</text>
@@ -20,17 +20,17 @@
 <text x='24.0' y='182.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v3</text>
 <text x='110.0' y='182.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>16:18</text>
 <text x='230.0' y='182.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>GAE, 3 configs, tool diversity rule + NS</text>
-<text x='560.0' y='182.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Tool PASS; no config healthy → STOP</text>
+<text x='560.0' y='182.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Tool validation passed; no configuration met the health criteria</text>
 <rect x='16.0' y='214.0' width='948.0' height='44.0' rx='4' fill='#f6f6f4' stroke='none' stroke-width='1'/>
 <text x='24.0' y='232.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v4 / v4.1</text>
 <text x='110.0' y='232.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>16:37 / 17:59</text>
 <text x='230.0' y='232.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Bounded learner search; PPO γ=0.9 lr=3e-4 selected</text>
-<text x='560.0' y='232.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Seeds 0–4: G0 'fails' — warm-up assumed nice opener (design error)</text>
+<text x='560.0' y='232.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Seeds 0–4: G0 not evaluable; warm-up assumed a cooperative start (design error)</text>
 <rect x='16.0' y='264.0' width='948.0' height='44.0' rx='4' fill='#f3f7fd' stroke='none' stroke-width='1'/>
 <text x='24.0' y='282.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v5</text>
 <text x='110.0' y='282.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>23:39</text>
 <text x='230.0' y='282.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Natural warm-up; fresh seeds 5–9 confirmatory</text>
-<text x='560.0' y='282.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>G0 PASS 5/5; G1 FAIL 0/5 → G2 not run</text>
+<text x='560.0' y='282.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>G0 passed 5/5; G1 not passed 0/5; G2 not run</text>
 <text x='24.0' y='298.0' font-size='9' fill='#2a78d6' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>confirmatory</text>
 <rect x='16.0' y='314.0' width='948.0' height='44.0' rx='4' fill='#f6f6f4' stroke='none' stroke-width='1'/>
 <text x='24.0' y='332.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v6</text>
@@ -41,24 +41,24 @@
 <text x='24.0' y='382.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v7</text>
 <text x='110.0' y='382.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>01:46</text>
 <text x='230.0' y='382.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Fresh seeds 10–14: H*_main, H_ctx(a,b), ecology</text>
-<text x='560.0' y='382.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>H*_main 5/5; H_ctx(b) 5/5; H_ctx(a) 0/5 (WSLS context unevaluable)</text>
+<text x='560.0' y='382.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>H*_main 5/5; H_ctx(b) 5/5; H_ctx(a) 0/5 (WSLS context not evaluable)</text>
 <text x='24.0' y='398.0' font-size='9' fill='#2a78d6' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>confirmatory</text>
 <rect x='16.0' y='414.0' width='948.0' height='44.0' rx='4' fill='#f6f6f4' stroke='none' stroke-width='1'/>
 <text x='24.0' y='432.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>Gate 0 (v8)</text>
 <text x='110.0' y='432.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>04:48</text>
 <text x='230.0' y='432.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Analytic: does standing beat all 65,536 memory-two rules?</text>
-<text x='560.0' y='432.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>FAIL: max gap 0.061 vs cooperable opponents → v8-B not run</text>
+<text x='560.0' y='432.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Not passed: max gap 0.061 vs cooperable opponents; follow-up training study not run</text>
 <rect x='16.0' y='464.0' width='948.0' height='44.0' rx='4' fill='#f3f7fd' stroke='none' stroke-width='1'/>
 <text x='24.0' y='482.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v8-A / A.1</text>
 <text x='110.0' y='482.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>07:14 / 07:47</text>
-<text x='230.0' y='482.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Context-direction interchange; tool fixed (L=4, breadth, SHIFT-4)</text>
-<text x='560.0' y='482.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>first tool FAILED; A.1 tool OK; H_A1, H_A2 5/5</text>
+<text x='230.0' y='482.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Context-direction interchange; validation revised (L=4, breadth, SHIFT-4)</text>
+<text x='560.0' y='482.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Initial validation failed; revised tool passed; H_A1, H_A2 5/5</text>
 <text x='24.0' y='498.0' font-size='9' fill='#2a78d6' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>confirmatory</text>
 <rect x='16.0' y='514.0' width='948.0' height='44.0' rx='4' fill='#f3f7fd' stroke='none' stroke-width='1'/>
 <text x='24.0' y='532.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>v8-A2 / A2.1</text>
 <text x='110.0' y='532.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>08:04 / 11-24 01:49</text>
-<text x='230.0' y='532.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Switch vs graded; tool fixed (open loop, per-suffix width)</text>
-<text x='560.0' y='532.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>first tool FAILED; A2.1 tool OK; GRADED state / SWITCH readout 5/5</text>
+<text x='230.0' y='532.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Switch vs graded; validation revised (open loop, per-suffix width)</text>
+<text x='560.0' y='532.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Initial validation failed; revised tool passed; GRADED state / SWITCH readout 5/5</text>
 <text x='24.0' y='548.0' font-size='9' fill='#2a78d6' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>confirmatory</text>
 <rect x='16.0' y='594.0' width='210.0' height='92.0' rx='6' fill='#ffffff' stroke='#2a78d6' stroke-width='2'/>
 <text x='26.0' y='614.0' font-size='11' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>G0 behaviour</text>

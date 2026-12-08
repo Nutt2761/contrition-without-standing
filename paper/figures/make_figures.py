@@ -156,16 +156,16 @@ def fig1():
 # ---------------------------------------------------------------- F2 protocol
 def fig2():
     rows = [
-        ("v1", "2026-11-22 15:50", "Harness locked; scripted sanity", "CTFT fails v1 G0.1 (does not repair partner errors) → expectation error"),
+        ("v1", "2026-11-22 15:50", "Harness locked; scripted sanity", "CTFT itself fails the first G0.1 (it does not repair partner errors); criterion corrected"),
         ("v2 / v2.1", "16:02 / 16:07", "G0.1 redefined; CTFT rule fixed (Boyd); BC tool; A2C pilots", "Pilots collapse to ALLD-like play; G2-own tool degenerate"),
-        ("v3", "16:18", "GAE, 3 configs, tool diversity rule + NS", "Tool PASS; no config healthy → STOP"),
-        ("v4 / v4.1", "16:37 / 17:59", "Bounded learner search; PPO γ=0.9 lr=3e-4 selected", "Seeds 0–4: G0 'fails' — warm-up assumed nice opener (design error)"),
-        ("v5", "23:39", "Natural warm-up; fresh seeds 5–9 confirmatory", "G0 PASS 5/5; G1 FAIL 0/5 → G2 not run"),
+        ("v3", "16:18", "GAE, 3 configs, tool diversity rule + NS", "Tool validation passed; no configuration met the health criteria"),
+        ("v4 / v4.1", "16:37 / 17:59", "Bounded learner search; PPO γ=0.9 lr=3e-4 selected", "Seeds 0–4: G0 not evaluable; warm-up assumed a cooperative start (design error)"),
+        ("v5", "23:39", "Natural warm-up; fresh seeds 5–9 confirmatory", "G0 passed 5/5; G1 not passed 0/5; G2 not run"),
         ("v6", "2026-11-23 01:34", "Repair-rule battery (340 suffixes), H_IS", "H_IS 0/5; R* proposed post hoc"),
-        ("v7", "01:46", "Fresh seeds 10–14: H*_main, H_ctx(a,b), ecology", "H*_main 5/5; H_ctx(b) 5/5; H_ctx(a) 0/5 (WSLS context unevaluable)"),
-        ("Gate 0 (v8)", "04:48", "Analytic: does standing beat all 65,536 memory-two rules?", "FAIL: max gap 0.061 vs cooperable opponents → v8-B not run"),
-        ("v8-A / A.1", "07:14 / 07:47", "Context-direction interchange; tool fixed (L=4, breadth, SHIFT-4)", "first tool FAILED; A.1 tool OK; H_A1, H_A2 5/5"),
-        ("v8-A2 / A2.1", "08:04 / 11-24 01:49", "Switch vs graded; tool fixed (open loop, per-suffix width)", "first tool FAILED; A2.1 tool OK; GRADED state / SWITCH readout 5/5"),
+        ("v7", "01:46", "Fresh seeds 10–14: H*_main, H_ctx(a,b), ecology", "H*_main 5/5; H_ctx(b) 5/5; H_ctx(a) 0/5 (WSLS context not evaluable)"),
+        ("Gate 0 (v8)", "04:48", "Analytic: does standing beat all 65,536 memory-two rules?", "Not passed: max gap 0.061 vs cooperable opponents; follow-up training study not run"),
+        ("v8-A / A.1", "07:14 / 07:47", "Context-direction interchange; validation revised (L=4, breadth, SHIFT-4)", "Initial validation failed; revised tool passed; H_A1, H_A2 5/5"),
+        ("v8-A2 / A2.1", "08:04 / 11-24 01:49", "Switch vs graded; validation revised (open loop, per-suffix width)", "Initial validation failed; revised tool passed; GRADED state / SWITCH readout 5/5"),
     ]
     rh, x0, y0 = 50, 16, 64
     s = SVG(980, y0 + len(rows) * rh + 160)
@@ -280,7 +280,7 @@ def fig4():
             if metric == "nat":
                 s.text(L - 8, y + rowh / 2 + 4, lab, 10, fill=INK, anchor="end", weight="bold" if key == "RSTAR" else "normal")
     s.text(16, H - 22, "Bars: mean over seeds; dots: individual seeds.  † POST-HOC, not pre-specified: Boerlijst, Nowak & Sigmund (1997) strategies,", 9.5, fill=INK2)
-    s.text(16, H - 9, "implemented from the paper's definitions (paper/posthoc/boerlijst_compare.py). All other rows are locked v6/v7 candidates.", 9.5, fill=INK2)
+    s.text(16, H - 9, "implemented from that paper's definitions. All other rows are locked v6/v7 candidates.", 9.5, fill=INK2)
     s.save("F4_battery.svg", "F4 battery agreement per candidate")
 
 
@@ -443,8 +443,9 @@ def fig8():
     lo_, hi_ = 0.05, 0.88
     pts = " ".join(f"{xa(a / 200):.1f},{ya(lo_ + (hi_ - lo_) / (1 + math.exp(k * (a / 200 - 0.5)))):.1f}" for a in range(201))
     s.add(f"<polyline points='{pts}' fill='none' stroke='{RED}' stroke-width='1.6' stroke-dasharray='5 3'/>")
-    s.text(xa(0.52), ya(0.80), f"illustration: one suffix with the median", 8.5, fill=RED)
-    s.text(xa(0.52), ya(0.80) + 11, f"per-suffix width w = {wmed:.2f} (centre arbitrary)", 8.5, fill=RED)
+    s.text(xa(0.52), ya(0.84), f"schematic: logistic with the measured", 8.5, fill=RED)
+    s.text(xa(0.52), ya(0.84) + 11, f"median per-suffix width w = {wmed:.2f};", 8.5, fill=RED)
+    s.text(xa(0.52), ya(0.84) + 22, f"centre chosen for illustration", 8.5, fill=RED)
     s.text(xa(0.02), ya(0.08), "blue: average over suffixes (gradual,", 8.5, fill=INK2)
     s.text(xa(0.02), ya(0.08) + 11, "thresholds differ between suffixes)", 8.5, fill=INK2)
     for a in (0, 0.5, 1.0):

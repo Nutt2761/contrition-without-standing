@@ -167,5 +167,5 @@
 <circle cx='603.3' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
 <text x='826.0' y='278.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.19</text>
 <text x='16.0' y='354.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Bars: mean over seeds; dots: individual seeds.  † POST-HOC, not pre-specified: Boerlijst, Nowak &amp; Sigmund (1997) strategies,</text>
-<text x='16.0' y='367.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>implemented from the paper's definitions (paper/posthoc/boerlijst_compare.py). All other rows are locked v6/v7 candidates.</text>
+<text x='16.0' y='367.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>implemented from that paper's definitions. All other rows are locked v6/v7 candidates.</text>
 </svg>
