@@ -1,0 +1,7 @@
+experiments/ipd-standing/ipd_standing/bc.py:113: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  tot += float(loss) * float(M.sum())
+  [CTFT s1] epoch 10 soft-CE 0.0161
+  [CTFT s1] epoch 20 soft-CE 0.0025
+  [CTFT s1] epoch 30 soft-CE 0.0008
+CTFT 1 fidelity {'agreement': 0.9999898074629756, 'kl': 0.000800083344078282, 'n': 98111} wall 73 s

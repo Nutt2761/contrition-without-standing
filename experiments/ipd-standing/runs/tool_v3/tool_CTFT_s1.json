@@ -1,0 +1,102 @@
+{
+ "net": "CTFT",
+ "seed": 1,
+ "g1": {
+  "p_err": 0.9986140727996826,
+  "p_ret": 0.0010046756360679865,
+  "diff": 0.9976093971636146,
+  "pass_": true
+ },
+ "g2": {
+  "opp": {
+   "test": "opp",
+   "m_used": 2,
+   "evaluable": true,
+   "tried": [
+    {
+     "m": 2,
+     "n_cand": 2000,
+     "n_gap": 2000,
+     "div_donor": 640,
+     "div_rec": 623
+    }
+   ],
+   "a_pair": 1.001622454047203,
+   "a_hist": 1.0041976560428303,
+   "orth_pair": -0.0015046957139229562,
+   "orth_hist": -0.0007625520125035196,
+   "rand_pair": 0.0010098363441988201,
+   "rand_hist": 0.0006327701312661792,
+   "ctft_target_shift": 0.9913873103260994,
+   "n_pairs": 2000,
+   "n_recipient_hist": 623,
+   "n_donor_hist": 640,
+   "per_class": {
+    "donor_opp_good": 187,
+    "donor_opp_bad": 453,
+    "recipient_opp_good": 190,
+    "recipient_opp_bad": 433
+   },
+   "b_div_donor": 1717,
+   "b_div_rec": 1752,
+   "b_n_pairs": 2000,
+   "b_pair": -0.0001592338302484677,
+   "b_hist": -0.00014815416883927855,
+   "b_evaluable": true,
+   "pass_a": true,
+   "pass_controls": true,
+   "pass_b": true,
+   "no_standing": false,
+   "pass": true,
+   "direction_counts": {
+    "n_good": 54292,
+    "n_bad": 47711
+   }
+  },
+  "own": {
+   "test": "own",
+   "m_used": 5,
+   "evaluable": true,
+   "tried": [
+    {
+     "m": 5,
+     "n_cand": 41,
+     "n_gap": 41,
+     "div_donor": 21,
+     "div_rec": 22
+    }
+   ],
+   "a_pair": 1.0035258182665197,
+   "a_hist": 1.005800457705151,
+   "orth_pair": -0.0034011818849050053,
+   "orth_hist": -0.0011272644698196515,
+   "rand_pair": 0.0030168218931493906,
+   "rand_hist": 0.0007108309985892836,
+   "ctft_target_shift": 0.9961780571356053,
+   "n_pairs": 41,
+   "n_recipient_hist": 22,
+   "n_donor_hist": 21,
+   "per_class": {
+    "donor_own_good": 20,
+    "donor_own_bad": 1,
+    "recipient_own_good": 21,
+    "recipient_own_bad": 1
+   },
+   "b_div_donor": 1458,
+   "b_div_rec": 1446,
+   "b_n_pairs": 2000,
+   "b_pair": 0.0002456500518601388,
+   "b_hist": 0.00025933842019220055,
+   "b_evaluable": true,
+   "pass_a": true,
+   "pass_controls": true,
+   "pass_b": true,
+   "no_standing": false,
+   "pass": true,
+   "direction_counts": {
+    "n_good": 54292,
+    "n_bad": 1807
+   }
+  }
+ }
+}

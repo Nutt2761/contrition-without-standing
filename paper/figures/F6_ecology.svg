@@ -1,0 +1,60 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='720' height='434' viewBox='0 0 720 434'>
+<title>F6 ecology CTFT vs R*</title>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='16.0' y='24.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>F6. Expected payoff per round [analytic], ε = 0.05 both players, δ = 0.99</text>
+<rect x='16' y='36' width='12' height='10' rx='2' fill='#eb6834'/>
+<text x='32.0' y='45.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>CTFT</text>
+<rect x='80' y='36' width='12' height='10' rx='2' fill='#2a78d6'/>
+<text x='96.0' y='45.0' font-size='10' fill='#0b0b0b' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>R*</text>
+<line x1='150.0' y1='64.0' x2='150.0' y2='364.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='150.0' y='378.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0</text>
+<line x1='288.7' y1='64.0' x2='288.7' y2='364.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='288.7' y='378.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>1</text>
+<line x1='427.4' y1='64.0' x2='427.4' y2='364.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='427.4' y='378.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>2</text>
+<line x1='566.1' y1='64.0' x2='566.1' y2='364.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='566.1' y='378.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>3</text>
+<text x='365.0' y='394.0' font-size='9.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>payoff per round (T=5, R=3, P=1, S=0)</text>
+<path d='M150.0,68.0 L498.1,68.0 Q502.1,68.0 502.1,72.0 L502.1,74.0 Q502.1,78.0 498.1,78.0 L150.0,78.0 Z' fill='#eb6834'/>
+<path d='M150.0,80.0 L532.1,80.0 Q536.1,80.0 536.1,84.0 L536.1,86.0 Q536.1,90.0 532.1,90.0 L150.0,90.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='82.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>TFT</text>
+<text x='590.0' y='82.0' font-size='9.5' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>R*−CTFT +0.245</text>
+<path d='M150.0,98.0 L467.7,98.0 Q471.7,98.0 471.7,102.0 L471.7,104.0 Q471.7,108.0 467.7,108.0 L150.0,108.0 Z' fill='#eb6834'/>
+<path d='M150.0,110.0 L503.1,110.0 Q507.1,110.0 507.1,114.0 L507.1,116.0 Q507.1,120.0 503.1,120.0 L150.0,120.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='112.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>WSLS</text>
+<text x='590.0' y='112.0' font-size='9.5' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>R*−CTFT +0.255</text>
+<path d='M150.0,128.0 L472.9,128.0 Q476.9,128.0 476.9,132.0 L476.9,134.0 Q476.9,138.0 472.9,138.0 L150.0,138.0 Z' fill='#eb6834'/>
+<path d='M150.0,140.0 L492.1,140.0 Q496.1,140.0 496.1,144.0 L496.1,146.0 Q496.1,150.0 492.1,150.0 L150.0,150.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='142.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Prober</text>
+<text x='590.0' y='142.0' font-size='9.5' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>R*−CTFT +0.138</text>
+<path d='M150.0,158.0 L548.7,158.0 Q552.7,158.0 552.7,162.0 L552.7,164.0 Q552.7,168.0 548.7,168.0 L150.0,168.0 Z' fill='#eb6834'/>
+<path d='M150.0,170.0 L547.7,170.0 Q551.7,170.0 551.7,174.0 L551.7,176.0 Q551.7,180.0 547.7,180.0 L150.0,180.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='172.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>CTFT</text>
+<text x='590.0' y='172.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>R*−CTFT -0.007</text>
+<path d='M150.0,188.0 L543.2,188.0 Q547.2,188.0 547.2,192.0 L547.2,194.0 Q547.2,198.0 543.2,198.0 L150.0,198.0 Z' fill='#eb6834'/>
+<path d='M150.0,200.0 L543.0,200.0 Q547.0,200.0 547.0,204.0 L547.0,206.0 Q547.0,210.0 543.0,210.0 L150.0,210.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='202.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>GTFT</text>
+<text x='590.0' y='202.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>R*−CTFT -0.002</text>
+<path d='M150.0,218.0 L563.6,218.0 Q567.6,218.0 567.6,222.0 L567.6,224.0 Q567.6,228.0 563.6,228.0 L150.0,228.0 Z' fill='#eb6834'/>
+<path d='M150.0,230.0 L563.2,230.0 Q567.2,230.0 567.2,234.0 L567.2,236.0 Q567.2,240.0 563.2,240.0 L150.0,240.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='232.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>TF2T</text>
+<text x='590.0' y='232.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>R*−CTFT -0.002</text>
+<path d='M150.0,248.0 L565.8,248.0 Q569.8,248.0 569.8,252.0 L569.8,254.0 Q569.8,258.0 565.8,258.0 L150.0,258.0 Z' fill='#eb6834'/>
+<path d='M150.0,260.0 L564.9,260.0 Q568.9,260.0 568.9,264.0 L568.9,266.0 Q568.9,270.0 564.9,270.0 L150.0,270.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='262.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>ALLC</text>
+<text x='590.0' y='262.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>R*−CTFT -0.007</text>
+<path d='M150.0,278.0 L323.4,278.0 Q327.4,278.0 327.4,282.0 L327.4,284.0 Q327.4,288.0 323.4,288.0 L150.0,288.0 Z' fill='#eb6834'/>
+<path d='M150.0,290.0 L250.9,290.0 Q254.9,290.0 254.9,294.0 L254.9,296.0 Q254.9,300.0 250.9,300.0 L150.0,300.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='292.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>GRIM</text>
+<text x='590.0' y='292.0' font-size='9.5' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>R*−CTFT -0.523</text>
+<path d='M150.0,308.0 L297.0,308.0 Q301.0,308.0 301.0,312.0 L301.0,314.0 Q301.0,318.0 297.0,318.0 L150.0,318.0 Z' fill='#eb6834'/>
+<path d='M150.0,320.0 L216.2,320.0 Q220.2,320.0 220.2,324.0 L220.2,326.0 Q220.2,330.0 216.2,330.0 L150.0,330.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='322.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>ALLD</text>
+<text x='590.0' y='322.0' font-size='9.5' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>R*−CTFT -0.582</text>
+<line x1='16.0' y1='332.0' x2='704.0' y2='332.0' stroke='#52514e' stroke-width='1'/>
+<path d='M150.0,338.0 L485.4,338.0 Q489.4,338.0 489.4,342.0 L489.4,344.0 Q489.4,348.0 485.4,348.0 L150.0,348.0 Z' fill='#eb6834'/>
+<path d='M150.0,350.0 L484.8,350.0 Q488.8,350.0 488.8,354.0 L488.8,356.0 Q488.8,360.0 484.8,360.0 L150.0,360.0 Z' fill='#2a78d6'/>
+<text x='142.0' y='352.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>C2 pool (weighted)</text>
+<text x='590.0' y='352.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>R*−CTFT -0.004</text>
+<text x='16.0' y='422.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Bold margins: |Δ| ≥ 0.1 (PROTOCOL_v7 §5). Pure R* gains vs TFT/WSLS/Prober, loses vs ALLD/GRIM; pool means nearly equal.</text>
+</svg>

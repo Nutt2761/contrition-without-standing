@@ -1,0 +1,1 @@
+SHORTGATE 1 fid {'overall': 0.9999315041684605, 'alld': 1.0, 'n': 102196} retry False A1 {'pass': True, 'evaluable': True}

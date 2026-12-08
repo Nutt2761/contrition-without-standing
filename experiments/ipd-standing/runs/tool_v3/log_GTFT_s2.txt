@@ -1,0 +1,2 @@
+GTFT 2 opp {'test': 'opp', 'm_used': None, 'evaluable': False, 'no_standing': True, 'pass': False}
+GTFT 2 own {'test': 'own', 'm_used': None, 'evaluable': False, 'no_standing': True, 'pass': False}

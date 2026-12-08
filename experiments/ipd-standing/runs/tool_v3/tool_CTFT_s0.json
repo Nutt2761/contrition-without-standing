@@ -1,0 +1,109 @@
+{
+ "net": "CTFT",
+ "seed": 0,
+ "g1": {
+  "p_err": 0.9981619715690613,
+  "p_ret": 0.0012702352833002806,
+  "diff": 0.996891736285761,
+  "pass_": true
+ },
+ "g2": {
+  "opp": {
+   "test": "opp",
+   "m_used": 2,
+   "evaluable": true,
+   "tried": [
+    {
+     "m": 2,
+     "n_cand": 2000,
+     "n_gap": 2000,
+     "div_donor": 742,
+     "div_rec": 743
+    }
+   ],
+   "a_pair": 1.000903194218874,
+   "a_hist": 1.0029218292310946,
+   "orth_pair": -0.0005336579611782213,
+   "orth_hist": 4.05218826870929e-05,
+   "rand_pair": 0.0027349180621059265,
+   "rand_hist": 0.001483100189674241,
+   "ctft_target_shift": 0.9713463902920485,
+   "n_pairs": 2000,
+   "n_recipient_hist": 743,
+   "n_donor_hist": 742,
+   "per_class": {
+    "donor_opp_good": 222,
+    "donor_opp_bad": 520,
+    "recipient_opp_good": 218,
+    "recipient_opp_bad": 525
+   },
+   "b_div_donor": 1750,
+   "b_div_rec": 1741,
+   "b_n_pairs": 2000,
+   "b_pair": -0.00013101229940048142,
+   "b_hist": -7.857313689305044e-05,
+   "b_evaluable": true,
+   "pass_a": true,
+   "pass_controls": true,
+   "pass_b": true,
+   "no_standing": false,
+   "pass": true,
+   "direction_counts": {
+    "n_good": 54558,
+    "n_bad": 44267
+   }
+  },
+  "own": {
+   "test": "own",
+   "m_used": 5,
+   "evaluable": true,
+   "tried": [
+    {
+     "m": 6,
+     "n_cand": 14,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 5,
+     "n_cand": 86,
+     "n_gap": 44,
+     "div_donor": 21,
+     "div_rec": 25
+    }
+   ],
+   "a_pair": 1.0012606490742078,
+   "a_hist": 1.0015306153297425,
+   "orth_pair": -0.001191899271692488,
+   "orth_hist": -0.0009204136615153403,
+   "rand_pair": 0.0007174291635104993,
+   "rand_hist": 0.00039165745430260417,
+   "ctft_target_shift": 0.9978379864584316,
+   "n_pairs": 44,
+   "n_recipient_hist": 25,
+   "n_donor_hist": 21,
+   "per_class": {
+    "donor_own_good": 20,
+    "donor_own_bad": 1,
+    "recipient_own_good": 24,
+    "recipient_own_bad": 1
+   },
+   "b_div_donor": 1463,
+   "b_div_rec": 1492,
+   "b_n_pairs": 2000,
+   "b_pair": 1.3744997064350174e-05,
+   "b_hist": 9.243847526965386e-06,
+   "b_evaluable": true,
+   "pass_a": true,
+   "pass_controls": true,
+   "pass_b": true,
+   "no_standing": false,
+   "pass": true,
+   "direction_counts": {
+    "n_good": 54558,
+    "n_bad": 1980
+   }
+  }
+ }
+}

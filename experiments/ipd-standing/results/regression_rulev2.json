@@ -1,0 +1,1730 @@
+[
+ {
+  "table": "B2",
+  "cell": "TFT-TFT",
+  "quantity": "rec",
+  "old": NaN,
+  "new": NaN,
+  "se_new": NaN,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-TFT",
+  "quantity": "loss1",
+  "old": 10.0,
+  "new": 10.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-TFT",
+  "quantity": "loss2",
+  "old": 10.0,
+  "new": 10.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-GTFT",
+  "quantity": "rec",
+  "old": 5.0506,
+  "new": 5.0378,
+  "se_new": 0.04948921129098159,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-GTFT",
+  "quantity": "loss1",
+  "old": 0.0274,
+  "new": 0.0175,
+  "se_new": 0.024441340243761003,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-GTFT",
+  "quantity": "loss2",
+  "old": 4.9329,
+  "new": 4.9265,
+  "se_new": 0.021455903863064313,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-WSLS",
+  "quantity": "rec",
+  "old": NaN,
+  "new": NaN,
+  "se_new": NaN,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-WSLS",
+  "quantity": "loss1",
+  "old": 19.0,
+  "new": 19.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-WSLS",
+  "quantity": "loss2",
+  "old": 19.0,
+  "new": 19.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-CTFT",
+  "quantity": "rec",
+  "old": NaN,
+  "new": NaN,
+  "se_new": NaN,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-CTFT",
+  "quantity": "loss1",
+  "old": 10.0,
+  "new": 10.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "TFT-CTFT",
+  "quantity": "loss2",
+  "old": 10.0,
+  "new": 10.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-TFT",
+  "quantity": "rec",
+  "old": 5.9198,
+  "new": 5.9512,
+  "se_new": 0.04837515758720749,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-TFT",
+  "quantity": "loss1",
+  "old": 2.9166,
+  "new": 2.928,
+  "se_new": 0.02220069564425198,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-TFT",
+  "quantity": "loss2",
+  "old": 2.9166,
+  "new": 2.928,
+  "se_new": 0.02220069564425198,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-GTFT",
+  "quantity": "rec",
+  "old": 2.9947,
+  "new": 2.9977,
+  "se_new": 0.024357930985208654,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-GTFT",
+  "quantity": "loss1",
+  "old": -0.0059,
+  "new": -0.0105,
+  "se_new": 0.018883183853980936,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-GTFT",
+  "quantity": "loss2",
+  "old": 2.9991,
+  "new": 3.008,
+  "se_new": 0.015453720644174168,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-WSLS",
+  "quantity": "rec",
+  "old": 10.5142,
+  "new": 10.5717,
+  "se_new": 0.0866313823659825,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-WSLS",
+  "quantity": "loss1",
+  "old": 11.9688,
+  "new": 12.0101,
+  "se_new": 0.08117153861340862,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-WSLS",
+  "quantity": "loss2",
+  "old": 5.4133,
+  "new": 5.4981,
+  "se_new": 0.04627433165781044,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-CTFT",
+  "quantity": "rec",
+  "old": 5.9198,
+  "new": 5.9512,
+  "se_new": 0.04837515758720749,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-CTFT",
+  "quantity": "loss1",
+  "old": 2.9166,
+  "new": 2.928,
+  "se_new": 0.02220069564425198,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "GTFT-CTFT",
+  "quantity": "loss2",
+  "old": 2.9166,
+  "new": 2.928,
+  "se_new": 0.02220069564425198,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-TFT",
+  "quantity": "rec",
+  "old": NaN,
+  "new": NaN,
+  "se_new": NaN,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-TFT",
+  "quantity": "loss1",
+  "old": 18.0,
+  "new": 18.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-TFT",
+  "quantity": "loss2",
+  "old": 23.0,
+  "new": 23.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-GTFT",
+  "quantity": "rec",
+  "old": 9.4166,
+  "new": 9.5622,
+  "se_new": 0.0875336468447019,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-GTFT",
+  "quantity": "loss1",
+  "old": 2.456,
+  "new": 2.6012,
+  "se_new": 0.04717010025255176,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-GTFT",
+  "quantity": "loss2",
+  "old": 13.9795,
+  "new": 14.1207,
+  "se_new": 0.08313389366213725,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-WSLS",
+  "quantity": "rec",
+  "old": 2.0,
+  "new": 2.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-WSLS",
+  "quantity": "loss1",
+  "old": 0.0,
+  "new": 0.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-WSLS",
+  "quantity": "loss2",
+  "old": 5.0,
+  "new": 5.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-CTFT",
+  "quantity": "rec",
+  "old": NaN,
+  "new": NaN,
+  "se_new": NaN,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-CTFT",
+  "quantity": "loss1",
+  "old": 18.0,
+  "new": 18.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "WSLS-CTFT",
+  "quantity": "loss2",
+  "old": 23.0,
+  "new": 23.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-TFT",
+  "quantity": "rec",
+  "old": 2.0,
+  "new": 2.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-TFT",
+  "quantity": "loss1",
+  "old": 1.0,
+  "new": 1.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-TFT",
+  "quantity": "loss2",
+  "old": 1.0,
+  "new": 1.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-GTFT",
+  "quantity": "rec",
+  "old": 1.6707,
+  "new": 1.6689,
+  "se_new": 0.00470632488778611,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-GTFT",
+  "quantity": "loss1",
+  "old": 0.0121,
+  "new": 0.0067,
+  "se_new": 0.014118974663358328,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-GTFT",
+  "quantity": "loss2",
+  "old": 1.6586,
+  "new": 1.6622,
+  "se_new": 0.00941264977557222,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-WSLS",
+  "quantity": "rec",
+  "old": NaN,
+  "new": NaN,
+  "se_new": NaN,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-WSLS",
+  "quantity": "loss1",
+  "old": 19.0,
+  "new": 19.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-WSLS",
+  "quantity": "loss2",
+  "old": 19.0,
+  "new": 19.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-CTFT",
+  "quantity": "rec",
+  "old": 2.0,
+  "new": 2.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-CTFT",
+  "quantity": "loss1",
+  "old": 1.0,
+  "new": 1.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B2",
+  "cell": "CTFT-CTFT",
+  "quantity": "loss2",
+  "old": 1.0,
+  "new": 1.0,
+  "se_new": 0.0,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-TFT",
+  "quantity": "pay1",
+  "old": 2.4639249999999997,
+  "new": 2.4544449999999998,
+  "se_new": 0.012312475950800433,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-TFT",
+  "quantity": "coop",
+  "old": 0.6237099999999999,
+  "new": 0.6168625,
+  "se_new": 0.006429859480322,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-GTFT",
+  "quantity": "pay1",
+  "old": 2.9713450000000003,
+  "new": 2.971415,
+  "se_new": 0.001017599274411732,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-GTFT",
+  "quantity": "coop",
+  "old": 0.9508599999999999,
+  "new": 0.951345,
+  "se_new": 0.0009891698195618043,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-WSLS",
+  "quantity": "pay1",
+  "old": 2.39598,
+  "new": 2.38264,
+  "se_new": 0.007916539774548094,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-WSLS",
+  "quantity": "coop",
+  "old": 0.598125,
+  "new": 0.5891225,
+  "se_new": 0.005258507454059032,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-CTFT",
+  "quantity": "pay1",
+  "old": 2.7524,
+  "new": 2.7032249999999998,
+  "se_new": 0.009775704003485569,
+  "match": false
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-CTFT",
+  "quantity": "coop",
+  "old": 0.7961075000000001,
+  "new": 0.7612650000000001,
+  "se_new": 0.006090977941783019,
+  "match": false
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-ALLC",
+  "quantity": "pay1",
+  "old": 3.008985,
+  "new": 3.0096149999999997,
+  "se_new": 0.0005154536521041117,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-ALLC",
+  "quantity": "coop",
+  "old": 0.9850625,
+  "new": 0.9851025,
+  "se_new": 0.00023720140863464192,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-ALLD",
+  "quantity": "pay1",
+  "old": 1.0154349999999999,
+  "new": 1.014885,
+  "se_new": 0.0006830287719439815,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 TFT-ALLD",
+  "quantity": "coop",
+  "old": 0.017382500000000002,
+  "new": 0.0173425,
+  "se_new": 0.00023669594149186148,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-TFT",
+  "quantity": "pay1",
+  "old": 2.9263999999999997,
+  "new": 2.92595,
+  "se_new": 0.0014208681734652119,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-TFT",
+  "quantity": "coop",
+  "old": 0.9504,
+  "new": 0.9506225,
+  "se_new": 0.0009987886776353506,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-GTFT",
+  "quantity": "pay1",
+  "old": 2.97101,
+  "new": 2.97146,
+  "se_new": 0.0008650819422267274,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-GTFT",
+  "quantity": "coop",
+  "old": 0.9717925000000001,
+  "new": 0.971735,
+  "se_new": 0.0005651186903068545,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-WSLS",
+  "quantity": "pay1",
+  "old": 2.77125,
+  "new": 2.7702799999999996,
+  "se_new": 0.00416258317618984,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-WSLS",
+  "quantity": "coop",
+  "old": 0.8966175000000001,
+  "new": 0.8967225000000001,
+  "se_new": 0.001938929780173187,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-CTFT",
+  "quantity": "pay1",
+  "old": 2.9576800000000003,
+  "new": 2.955985,
+  "se_new": 0.000951451541086059,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-CTFT",
+  "quantity": "coop",
+  "old": 0.9647850000000001,
+  "new": 0.9643474999999999,
+  "se_new": 0.0008061826245796756,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-ALLC",
+  "quantity": "pay1",
+  "old": 3.0048649999999997,
+  "new": 3.003085,
+  "se_new": 0.0006384868365443718,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-ALLC",
+  "quantity": "coop",
+  "old": 0.986695,
+  "new": 0.9867475,
+  "se_new": 0.00021189004493166077,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-ALLD",
+  "quantity": "pay1",
+  "old": 0.6888350000000001,
+  "new": 0.69072,
+  "se_new": 0.001254234708778506,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 GTFT-ALLD",
+  "quantity": "coop",
+  "old": 0.1780575,
+  "new": 0.17786499999999997,
+  "se_new": 0.0005381973907698099,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-TFT",
+  "quantity": "pay1",
+  "old": 2.398185,
+  "new": 2.37655,
+  "se_new": 0.007642594896810687,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-TFT",
+  "quantity": "coop",
+  "old": 0.59696,
+  "new": 0.5830525,
+  "se_new": 0.0050960446097355165,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-GTFT",
+  "quantity": "pay1",
+  "old": 2.93025,
+  "new": 2.929425,
+  "se_new": 0.001911595818569808,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-GTFT",
+  "quantity": "coop",
+  "old": 0.8984650000000001,
+  "new": 0.8973525,
+  "se_new": 0.0019862066888319454,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-WSLS",
+  "quantity": "pay1",
+  "old": 2.9508500000000004,
+  "new": 2.95156,
+  "se_new": 0.0010367213662268151,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-WSLS",
+  "quantity": "coop",
+  "old": 0.9707075,
+  "new": 0.9705049999999998,
+  "se_new": 0.00044939897021959753,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-CTFT",
+  "quantity": "pay1",
+  "old": 2.45479,
+  "new": 2.44371,
+  "se_new": 0.007771420776208226,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-CTFT",
+  "quantity": "coop",
+  "old": 0.6259049999999999,
+  "new": 0.6187449999999999,
+  "se_new": 0.005240886553520012,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-ALLC",
+  "quantity": "pay1",
+  "old": 3.82748,
+  "new": 3.84538,
+  "se_new": 0.01447814291344792,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-ALLC",
+  "quantity": "coop",
+  "old": 0.7794000000000001,
+  "new": 0.7750925,
+  "se_new": 0.0036268911664514123,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-ALLD",
+  "quantity": "pay1",
+  "old": 0.534135,
+  "new": 0.53353,
+  "se_new": 0.0007749126335204438,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 WSLS-ALLD",
+  "quantity": "coop",
+  "old": 0.25571499999999997,
+  "new": 0.2556325,
+  "se_new": 0.00013495149371405894,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-TFT",
+  "quantity": "pay1",
+  "old": 2.7274,
+  "new": 2.70575,
+  "se_new": 0.009345567244802594,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-TFT",
+  "quantity": "coop",
+  "old": 0.79292,
+  "new": 0.7712275000000001,
+  "se_new": 0.005796712548515764,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-GTFT",
+  "quantity": "pay1",
+  "old": 2.971755,
+  "new": 2.971505,
+  "se_new": 0.0008948243881822209,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-GTFT",
+  "quantity": "coop",
+  "old": 0.9658724999999999,
+  "new": 0.9653525,
+  "se_new": 0.000762996826931743,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-WSLS",
+  "quantity": "pay1",
+  "old": 2.4406350000000003,
+  "new": 2.4238199999999996,
+  "se_new": 0.007853233784937316,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-WSLS",
+  "quantity": "coop",
+  "old": 0.6354825000000001,
+  "new": 0.6244825,
+  "se_new": 0.005183584231903562,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-CTFT",
+  "quantity": "pay1",
+  "old": 2.98004,
+  "new": 2.98019,
+  "se_new": 0.0003239889949811092,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-CTFT",
+  "quantity": "coop",
+  "old": 0.9803924999999999,
+  "new": 0.9803399999999999,
+  "se_new": 0.00030180786601410534,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-ALLC",
+  "quantity": "pay1",
+  "old": 3.0086549999999996,
+  "new": 3.0092950000000003,
+  "se_new": 0.0005183113172810534,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-ALLC",
+  "quantity": "coop",
+  "old": 0.9851449999999999,
+  "new": 0.9851825,
+  "se_new": 0.00023487360294285832,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-ALLD",
+  "quantity": "pay1",
+  "old": 1.015155,
+  "new": 1.0147449999999998,
+  "se_new": 0.0006810093602504658,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 CTFT-ALLD",
+  "quantity": "coop",
+  "old": 0.017522500000000003,
+  "new": 0.0174125,
+  "se_new": 0.0002371546670130826,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-TFT",
+  "quantity": "pay1",
+  "old": 2.960175,
+  "new": 2.96067,
+  "se_new": 0.0006701493864805078,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-TFT",
+  "quantity": "coop",
+  "old": 0.9851625,
+  "new": 0.985065,
+  "se_new": 0.00024966599309499116,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-GTFT",
+  "quantity": "pay1",
+  "old": 2.97126,
+  "new": 2.970435,
+  "se_new": 0.0007212530630652331,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-GTFT",
+  "quantity": "coop",
+  "old": 0.9863675,
+  "new": 0.9866900000000001,
+  "se_new": 0.00022210522445618162,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-WSLS",
+  "quantity": "pay1",
+  "old": 1.72172,
+  "new": 1.6973099999999999,
+  "se_new": 0.021729789406426555,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-WSLS",
+  "quantity": "coop",
+  "old": 0.779445,
+  "new": 0.7752074999999999,
+  "se_new": 0.0036377133823876783,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-CTFT",
+  "quantity": "pay1",
+  "old": 2.960735,
+  "new": 2.961105,
+  "se_new": 0.0006608257453108697,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-CTFT",
+  "quantity": "coop",
+  "old": 0.985255,
+  "new": 0.9851375,
+  "se_new": 0.0002475350831041278,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-ALLC",
+  "quantity": "pay1",
+  "old": 2.98935,
+  "new": 2.9902100000000003,
+  "se_new": 0.0007989958036775245,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-ALLC",
+  "quantity": "coop",
+  "old": 0.9900074999999999,
+  "new": 0.98998,
+  "se_new": 0.00015438891131145386,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-ALLD",
+  "quantity": "pay1",
+  "old": 0.040290000000000006,
+  "new": 0.04003,
+  "se_new": 0.0006746141150348132,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLC-ALLD",
+  "quantity": "coop",
+  "old": 0.5001125,
+  "new": 0.49993999999999994,
+  "se_new": 0.00015924590813976724,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-TFT",
+  "quantity": "pay1",
+  "old": 1.088365,
+  "new": 1.0884650000000002,
+  "se_new": 0.0010692109179142287,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-TFT",
+  "quantity": "coop",
+  "old": 0.017252500000000004,
+  "new": 0.017380000000000003,
+  "se_new": 0.0002497458167276741,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-GTFT",
+  "quantity": "pay1",
+  "old": 2.37395,
+  "new": 2.370655,
+  "se_new": 0.0042227037786473015,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-GTFT",
+  "quantity": "coop",
+  "old": 0.178865,
+  "new": 0.17805500000000002,
+  "se_new": 0.0005589426552803891,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-WSLS",
+  "quantity": "pay1",
+  "old": 2.9898900000000004,
+  "new": 2.989725,
+  "se_new": 0.0006544674955280068,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-WSLS",
+  "quantity": "coop",
+  "old": 0.255505,
+  "new": 0.2556425,
+  "se_new": 0.00014318325738435774,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-CTFT",
+  "quantity": "pay1",
+  "old": 1.089605,
+  "new": 1.089085,
+  "se_new": 0.0010656093553916926,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-CTFT",
+  "quantity": "coop",
+  "old": 0.017407500000000006,
+  "new": 0.017457500000000004,
+  "se_new": 0.00024973347905429214,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-ALLC",
+  "quantity": "pay1",
+  "old": 4.939915000000001,
+  "new": 4.9400699999999995,
+  "se_new": 0.0009517094361467961,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-ALLC",
+  "quantity": "coop",
+  "old": 0.49988749999999993,
+  "new": 0.50006,
+  "se_new": 0.00015924590813976721,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-ALLD",
+  "quantity": "pay1",
+  "old": 1.0304449999999998,
+  "new": 1.02969,
+  "se_new": 0.0008868147159019978,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.01 ALLD-ALLD",
+  "quantity": "coop",
+  "old": 0.0099925,
+  "new": 0.010020000000000001,
+  "se_new": 0.00015438891131145375,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-TFT",
+  "quantity": "pay1",
+  "old": 2.278165,
+  "new": 2.2659800000000003,
+  "se_new": 0.00692204119131447,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-TFT",
+  "quantity": "coop",
+  "old": 0.5175325000000001,
+  "new": 0.5092275,
+  "se_new": 0.003303526188639804,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-GTFT",
+  "quantity": "pay1",
+  "old": 2.8596350000000004,
+  "new": 2.85714,
+  "se_new": 0.0023156170845980736,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-GTFT",
+  "quantity": "coop",
+  "old": 0.81221,
+  "new": 0.8126475000000001,
+  "se_new": 0.0015983277653208044,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-WSLS",
+  "quantity": "pay1",
+  "old": 2.2693149999999997,
+  "new": 2.273485,
+  "se_new": 0.0038933839026241957,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-WSLS",
+  "quantity": "coop",
+  "old": 0.5138475,
+  "new": 0.5162974999999999,
+  "se_new": 0.0024526798368584785,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-CTFT",
+  "quantity": "pay1",
+  "old": 2.658835,
+  "new": 2.596295,
+  "se_new": 0.005821721430592107,
+  "match": false
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-CTFT",
+  "quantity": "coop",
+  "old": 0.7032375,
+  "new": 0.66674,
+  "se_new": 0.0034281025052916355,
+  "match": false
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-ALLC",
+  "quantity": "pay1",
+  "old": 3.0363900000000004,
+  "new": 3.0347049999999998,
+  "se_new": 0.001147564760647468,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-ALLC",
+  "quantity": "coop",
+  "old": 0.9281475,
+  "new": 0.9276925,
+  "se_new": 0.0005252809856294664,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-ALLD",
+  "quantity": "pay1",
+  "old": 1.09328,
+  "new": 1.0954650000000001,
+  "se_new": 0.0015401236170372028,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 TFT-ALLD",
+  "quantity": "coop",
+  "old": 0.0741275,
+  "new": 0.0745375,
+  "se_new": 0.000526278740842781,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-TFT",
+  "quantity": "pay1",
+  "old": 2.698555,
+  "new": 2.69713,
+  "se_new": 0.0028578716784576825,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-TFT",
+  "quantity": "coop",
+  "old": 0.8119299999999999,
+  "new": 0.8118350000000001,
+  "se_new": 0.001673120469992256,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-GTFT",
+  "quantity": "pay1",
+  "old": 2.86075,
+  "new": 2.85983,
+  "se_new": 0.0018659723880467664,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-GTFT",
+  "quantity": "coop",
+  "old": 0.8755,
+  "new": 0.87528,
+  "se_new": 0.0010613248845242962,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-WSLS",
+  "quantity": "pay1",
+  "old": 2.375875,
+  "new": 2.37762,
+  "se_new": 0.004420455409347099,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-WSLS",
+  "quantity": "coop",
+  "old": 0.7121775,
+  "new": 0.7147275,
+  "se_new": 0.0019697682555901673,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-CTFT",
+  "quantity": "pay1",
+  "old": 2.8319099999999997,
+  "new": 2.82126,
+  "se_new": 0.0017675651859794838,
+  "match": false
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-CTFT",
+  "quantity": "coop",
+  "old": 0.862945,
+  "new": 0.8595250000000001,
+  "se_new": 0.0013101491769511844,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-ALLC",
+  "quantity": "pay1",
+  "old": 3.00887,
+  "new": 3.0052999999999996,
+  "se_new": 0.0013995602054819823,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-ALLC",
+  "quantity": "coop",
+  "old": 0.9351849999999999,
+  "new": 0.935255,
+  "se_new": 0.00047012604000788266,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-ALLD",
+  "quantity": "pay1",
+  "old": 0.796115,
+  "new": 0.797995,
+  "se_new": 0.001853548115268556,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 GTFT-ALLD",
+  "quantity": "coop",
+  "old": 0.2157575,
+  "new": 0.2160875,
+  "se_new": 0.0006440698096244458,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-TFT",
+  "quantity": "pay1",
+  "old": 2.280915,
+  "new": 2.275045,
+  "se_new": 0.00388826330982954,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-TFT",
+  "quantity": "coop",
+  "old": 0.520105,
+  "new": 0.5160525,
+  "se_new": 0.002459615966864432,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-GTFT",
+  "quantity": "pay1",
+  "old": 2.78871,
+  "new": 2.783765,
+  "se_new": 0.0026958982997588475,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-GTFT",
+  "quantity": "coop",
+  "old": 0.7127674999999999,
+  "new": 0.7154775,
+  "se_new": 0.0019942681236732184,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-WSLS",
+  "quantity": "pay1",
+  "old": 2.7814750000000004,
+  "new": 2.778225,
+  "se_new": 0.002237908087390456,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-WSLS",
+  "quantity": "coop",
+  "old": 0.8655775,
+  "new": 0.8650399999999999,
+  "se_new": 0.0008786042028953341,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-CTFT",
+  "quantity": "pay1",
+  "old": 2.4027600000000002,
+  "new": 2.4083900000000003,
+  "se_new": 0.003591177307576786,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-CTFT",
+  "quantity": "coop",
+  "old": 0.5652725000000001,
+  "new": 0.5694275,
+  "se_new": 0.002432988990764072,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-ALLC",
+  "quantity": "pay1",
+  "old": 3.80177,
+  "new": 3.8108950000000004,
+  "se_new": 0.006971102512891719,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-ALLC",
+  "quantity": "coop",
+  "old": 0.7319475,
+  "new": 0.7287224999999998,
+  "se_new": 0.0017245973384328673,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-ALLD",
+  "quantity": "pay1",
+  "old": 0.6715800000000001,
+  "new": 0.672745,
+  "se_new": 0.0018249850809104017,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 WSLS-ALLD",
+  "quantity": "coop",
+  "old": 0.27514250000000007,
+  "new": 0.27575750000000004,
+  "se_new": 0.00031275831165855736,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-TFT",
+  "quantity": "pay1",
+  "old": 2.56671,
+  "new": 2.51837,
+  "se_new": 0.0062696652065163585,
+  "match": false
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-TFT",
+  "quantity": "coop",
+  "old": 0.710595,
+  "new": 0.6664024999999999,
+  "se_new": 0.0034735273334012915,
+  "match": false
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-GTFT",
+  "quantity": "pay1",
+  "old": 2.86234,
+  "new": 2.8626,
+  "se_new": 0.001906101577362346,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-GTFT",
+  "quantity": "coop",
+  "old": 0.8626975000000001,
+  "new": 0.8603924999999999,
+  "se_new": 0.0012706412644696273,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-WSLS",
+  "quantity": "pay1",
+  "old": 2.3025150000000005,
+  "new": 2.30508,
+  "se_new": 0.0038492675225892605,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-WSLS",
+  "quantity": "coop",
+  "old": 0.567995,
+  "new": 0.5698774999999999,
+  "se_new": 0.0024358878860784097,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-CTFT",
+  "quantity": "pay1",
+  "old": 2.9044749999999997,
+  "new": 2.902085,
+  "se_new": 0.0008219814039431964,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-CTFT",
+  "quantity": "coop",
+  "old": 0.9099175,
+  "new": 0.9091425,
+  "se_new": 0.000611090726181985,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-ALLC",
+  "quantity": "pay1",
+  "old": 3.0282799999999996,
+  "new": 3.0271500000000002,
+  "se_new": 0.0011752057728792048,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-ALLC",
+  "quantity": "coop",
+  "old": 0.9302174999999999,
+  "new": 0.9296375,
+  "se_new": 0.0005056362445095898,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-ALLD",
+  "quantity": "pay1",
+  "old": 1.08853,
+  "new": 1.092665,
+  "se_new": 0.001516037976485466,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 CTFT-ALLD",
+  "quantity": "coop",
+  "old": 0.07637999999999999,
+  "new": 0.07583500000000001,
+  "se_new": 0.0005336197382265999,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-TFT",
+  "quantity": "pay1",
+  "old": 2.813745,
+  "new": 2.81061,
+  "se_new": 0.001564184955360003,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-TFT",
+  "quantity": "coop",
+  "old": 0.9281200000000001,
+  "new": 0.9275950000000001,
+  "se_new": 0.0005216206121915265,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-GTFT",
+  "quantity": "pay1",
+  "old": 2.8586300000000002,
+  "new": 2.8553800000000003,
+  "se_new": 0.0016491589751522818,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-GTFT",
+  "quantity": "coop",
+  "old": 0.934775,
+  "new": 0.9349325,
+  "se_new": 0.00047612066184385903,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-WSLS",
+  "quantity": "pay1",
+  "old": 1.614365,
+  "new": 1.59962,
+  "se_new": 0.01021473427928482,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-WSLS",
+  "quantity": "coop",
+  "old": 0.7315325,
+  "new": 0.7290224999999999,
+  "se_new": 0.0017312381202997983,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-CTFT",
+  "quantity": "pay1",
+  "old": 2.825835,
+  "new": 2.822625,
+  "se_new": 0.001463121696954871,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-CTFT",
+  "quantity": "coop",
+  "old": 0.9300975000000001,
+  "new": 0.9295650000000001,
+  "se_new": 0.0005015973234327259,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-ALLC",
+  "quantity": "pay1",
+  "old": 2.94964,
+  "new": 2.9476900000000006,
+  "se_new": 0.0017890960747720523,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-ALLC",
+  "quantity": "coop",
+  "old": 0.9503975,
+  "new": 0.95006,
+  "se_new": 0.00034469582999394576,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-ALLD",
+  "quantity": "pay1",
+  "old": 0.20012,
+  "new": 0.20216,
+  "se_new": 0.0015835220055123774,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLC-ALLD",
+  "quantity": "coop",
+  "old": 0.49968250000000003,
+  "new": 0.49999,
+  "se_new": 0.0003480963531424468,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-TFT",
+  "quantity": "pay1",
+  "old": 1.33807,
+  "new": 1.34256,
+  "se_new": 0.002284954576663925,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-TFT",
+  "quantity": "coop",
+  "old": 0.074055,
+  "new": 0.07465999999999999,
+  "se_new": 0.000522644771864751,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-GTFT",
+  "quantity": "pay1",
+  "old": 2.4624349999999997,
+  "new": 2.46141,
+  "se_new": 0.0041114067623583,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-GTFT",
+  "quantity": "coop",
+  "old": 0.2170025,
+  "new": 0.2162725,
+  "se_new": 0.0006367829192403297,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-WSLS",
+  "quantity": "pay1",
+  "old": 2.931075,
+  "new": 2.928365,
+  "se_new": 0.0015230960562606015,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-WSLS",
+  "quantity": "coop",
+  "old": 0.2757275,
+  "new": 0.27539250000000004,
+  "se_new": 0.00030693468792668656,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-CTFT",
+  "quantity": "pay1",
+  "old": 1.3585399999999999,
+  "new": 1.35217,
+  "se_new": 0.0022815557404097316,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-CTFT",
+  "quantity": "coop",
+  "old": 0.076645,
+  "new": 0.07587999999999999,
+  "se_new": 0.0005291555589858294,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-ALLC",
+  "quantity": "pay1",
+  "old": 4.705365,
+  "new": 4.702799999999999,
+  "se_new": 0.0021634094250373276,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-ALLC",
+  "quantity": "coop",
+  "old": 0.5003175,
+  "new": 0.50001,
+  "se_new": 0.00034809635314244676,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-ALLD",
+  "quantity": "pay1",
+  "old": 1.144875,
+  "new": 1.1473499999999999,
+  "se_new": 0.0020213766258328665,
+  "match": true
+ },
+ {
+  "table": "B3",
+  "cell": "e=0.05 ALLD-ALLD",
+  "quantity": "coop",
+  "old": 0.04960250000000001,
+  "new": 0.04994,
+  "se_new": 0.0003446958299939458,
+  "match": true
+ }
+]

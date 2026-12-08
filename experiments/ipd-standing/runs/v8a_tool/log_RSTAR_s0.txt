@@ -1,0 +1,1 @@
+RSTAR 0 fid {'overall': 1.0, 'alld': 1.0, 'n': 106317} retry False A1 {'pass': None, 'evaluable': False}

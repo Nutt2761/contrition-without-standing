@@ -1,0 +1,114 @@
+{
+ "control": "SHIFT4",
+ "seed": 1,
+ "n_nat": {
+  "1": 4,
+  "2": 16,
+  "3": 57,
+  "4": 158
+ },
+ "analysis": {
+  "excluded_TFT": 0,
+  "n_test": {
+   "TFT": 50,
+   "ALLD": 50
+  },
+  "H_A1": {
+   "n_analysed": 158,
+   "main": {
+    "evaluable": false,
+    "n_suffixes": 0,
+    "n_cells": 0
+   },
+   "breadth": 0.0,
+   "evaluable": false,
+   "pass": false
+  },
+  "H_A2": {
+   "n_analysed": 158,
+   "main": {
+    "evaluable": false,
+    "n_suffixes": 0,
+    "n_cells": 0
+   },
+   "breadth": 0.0,
+   "evaluable": false,
+   "pass": false
+  },
+  "descriptive": {
+   "k_curve": {
+    "1": {
+     "pair": null,
+     "suffix": null,
+     "breadth": 0.0
+    },
+    "2": {
+     "pair": null,
+     "suffix": null,
+     "breadth": 0.0
+    },
+    "4": {
+     "pair": null,
+     "suffix": null,
+     "breadth": 0.0
+    },
+    "8": {
+     "pair": null,
+     "suffix": null,
+     "breadth": 0.0
+    }
+   },
+   "by_step": {
+    "1": {
+     "pair": null,
+     "suffix": null,
+     "breadth": 0.0
+    },
+    "2": {
+     "pair": null,
+     "suffix": null,
+     "breadth": 0.0
+    }
+   },
+   "by_L": {
+    "1": {
+     "evaluable": true,
+     "n_suffixes": 1,
+     "n_cells": 100,
+     "pair": 1.0,
+     "suffix": 1.0,
+     "breadth": 0.25
+    },
+    "2": {
+     "evaluable": true,
+     "n_suffixes": 3,
+     "n_cells": 300,
+     "pair": 1.0,
+     "suffix": 1.0,
+     "breadth": 0.1875
+    },
+    "3": {
+     "evaluable": true,
+     "n_suffixes": 6,
+     "n_cells": 600,
+     "pair": 1.0,
+     "suffix": 1.0,
+     "breadth": 0.10526315789473684
+    },
+    "4": {
+     "evaluable": false,
+     "n_suffixes": 0,
+     "n_cells": 0,
+     "breadth": 0.0
+    }
+   },
+   "probe_acc": 1.0
+  },
+  "teacher_checks": {
+   "fidelity_analysed_cells": 1.0,
+   "n_fid_cells": 15800,
+   "teacher_ctx_dependent_cells": 0,
+   "n_pair_cells": 15800
+  }
+ }
+}

@@ -1,0 +1,1 @@
+G2 class {0: {'opp': False, 'own_ge3': False, 'own_le2': False, 'own_m': 8}, 1: {'opp': False, 'own_ge3': False, 'own_le2': False, 'own_m': 7}, 2: {'opp': False, 'own_ge3': False, 'own_le2': False, 'own_m': 8}, 3: {'opp': False, 'own_ge3': False, 'own_le2': False, 'own_m': 6}, 4: {'opp': False, 'own_ge3': False, 'own_le2': False, 'own_m': 7}} -> no evidence of standing mediation

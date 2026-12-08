@@ -1,0 +1,143 @@
+{
+ "teacher": "SHORTGATE",
+ "seed": 1,
+ "fidelity": {
+  "overall": 0.9999315041684605,
+  "alld": 1.0,
+  "n": 102196
+ },
+ "retry": false,
+ "usable": true,
+ "n_nat": {
+  "1": 4,
+  "2": 16,
+  "3": 57,
+  "4": 159
+ },
+ "analysis": {
+  "excluded_TFT": 0,
+  "n_test": {
+   "TFT": 50,
+   "ALLD": 50
+  },
+  "H_A1": {
+   "main": {
+    "evaluable": true,
+    "n_suffixes": 12,
+    "n_cells": 1200,
+    "pair": 0.9991865158081055,
+    "suffix": 0.9991865158081055
+   },
+   "orth": {
+    "evaluable": true,
+    "n_suffixes": 12,
+    "n_cells": 1200,
+    "pair": 0.000838512962218374,
+    "suffix": 0.000838512962218374
+   },
+   "rand": {
+    "pair": 0.028412088798941113,
+    "suffix": 0.028412088336608576
+   },
+   "inv": {
+    "pair": 6.1980276768736076e-06,
+    "suffix": 6.1980276768736076e-06
+   },
+   "pass": true,
+   "evaluable": true
+  },
+  "H_A2": {
+   "main": {
+    "evaluable": true,
+    "n_suffixes": 12,
+    "n_cells": 1200,
+    "pair": 0.9991613626480103,
+    "suffix": 0.9991614818572998
+   },
+   "orth": {
+    "evaluable": true,
+    "n_suffixes": 12,
+    "n_cells": 1200,
+    "pair": 0.000813392223790288,
+    "suffix": 0.000813392223790288
+   },
+   "rand": {
+    "pair": 0.03906588729907526,
+    "suffix": 0.03906588615303917
+   },
+   "inv": {
+    "pair": 2.6514750061323866e-05,
+    "suffix": 2.651475188031327e-05
+   },
+   "pass": true,
+   "evaluable": true
+  },
+  "descriptive": {
+   "k_curve": {
+    "1": {
+     "pair": 0.9991865158081055,
+     "suffix": 0.9991865158081055,
+     "n_suffixes": 12
+    },
+    "2": {
+     "pair": 0.9991830587387085,
+     "suffix": 0.9991829991340637,
+     "n_suffixes": 12
+    },
+    "4": {
+     "pair": 0.9992494583129883,
+     "suffix": 0.9992494583129883,
+     "n_suffixes": 12
+    },
+    "8": {
+     "pair": 0.9994258880615234,
+     "suffix": 0.9994258880615234,
+     "n_suffixes": 12
+    }
+   },
+   "by_L": {
+    "1": {
+     "evaluable": true,
+     "n_suffixes": 1,
+     "n_cells": 100,
+     "pair": 0.9999879598617554,
+     "suffix": 0.9999879598617554
+    },
+    "2": {
+     "evaluable": true,
+     "n_suffixes": 4,
+     "n_cells": 400,
+     "pair": 0.9998002648353577,
+     "suffix": 0.9998003244400024
+    },
+    "3": {
+     "evaluable": true,
+     "n_suffixes": 8,
+     "n_cells": 800,
+     "pair": 0.9991836547851562,
+     "suffix": 0.999183714389801
+    },
+    "4": {
+     "evaluable": true,
+     "n_suffixes": 4,
+     "n_cells": 400,
+     "pair": 0.9991923570632935,
+     "suffix": 0.9991923570632935
+    }
+   },
+   "by_step": {
+    "1": {
+     "pair": 0.9560061693191528,
+     "suffix": 0.9560062289237976,
+     "n_suffixes": 12
+    },
+    "2": {
+     "pair": 1.374398946762085,
+     "suffix": 1.3743988275527954,
+     "n_suffixes": 12
+    }
+   },
+   "probe_acc": 1.0
+  }
+ }
+}

@@ -1,0 +1,8 @@
+experiments/ipd-standing/ipd_standing/bc.py:113: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:821.)
+  tot += float(loss) * float(M.sum())
+  [M3 s0] epoch 10 soft-CE 0.0154
+  [M3 s0] epoch 20 soft-CE 0.0025
+  [M3 s0] epoch 30 soft-CE 0.0009
+M3 0 opp {'test': 'opp', 'm_used': 2, 'evaluable': True, 'a_pair': 0.999, 'a_hist': 0.999, 'orth_pair': 0.001, 'orth_hist': 0.001, 'rand_pair': 0.001, 'rand_hist': 0.001, 'ctft_target_shift': 0.989, 'n_pairs': 1205, 'n_recipient_hist': 522, 'n_donor_hist': 536, 'b_div_donor': 1723, 'b_div_rec': 1728, 'b_n_pairs': 2000, 'b_pair': -0.001, 'b_hist': -0.001, 'b_evaluable': True, 'pass_a': True, 'pass_controls': True, 'pass_b': True, 'no_standing': False, 'pass': True}
+M3 0 own {'test': 'own', 'm_used': 1, 'evaluable': True, 'a_pair': 1.008, 'a_hist': 1.009, 'orth_pair': -0.006, 'orth_hist': -0.005, 'rand_pair': 0.003, 'rand_hist': 0.002, 'ctft_target_shift': 0.994, 'n_pairs': 1545, 'n_recipient_hist': 966, 'n_donor_hist': 957, 'b_div_donor': 1523, 'b_div_rec': 1548, 'b_n_pairs': 2000, 'b_pair': 0.014, 'b_hist': 0.016, 'b_evaluable': True, 'pass_a': True, 'pass_controls': True, 'pass_b': True, 'no_standing': False, 'pass': True}

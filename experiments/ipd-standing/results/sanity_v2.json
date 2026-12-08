@@ -1,0 +1,1352 @@
+{
+ "CTFT": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.018933333333333333,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true,
+    "g01_ctft2": 0.9606902398882848,
+    "g01_tf2t2": 0.9697757934582161,
+    "g01_tft_agentonly": 0.9792448287623137,
+    "g01_tft2_exploratory": 0.6633185203222337,
+    "pass_g01": true
+   },
+   {
+    "seed": 1,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019222222222222224,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true,
+    "g01_ctft2": 0.9622889248526673,
+    "g01_tf2t2": 0.9707422631516541,
+    "g01_tft_agentonly": 0.980056338028169,
+    "g01_tft2_exploratory": 0.6260109074829263,
+    "pass_g01": true
+   },
+   {
+    "seed": 2,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.021266666666666666,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true,
+    "g01_ctft2": 0.962455776788298,
+    "g01_tf2t2": 0.9698867281379562,
+    "g01_tft_agentonly": 0.9806057703818987,
+    "g01_tft2_exploratory": 0.614514896867838,
+    "pass_g01": true
+   },
+   {
+    "seed": 3,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.0196,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true,
+    "g01_ctft2": 0.9618379446640316,
+    "g01_tf2t2": 0.9686550662855208,
+    "g01_tft_agentonly": 0.9805058788657247,
+    "g01_tft2_exploratory": 0.653444514471324,
+    "pass_g01": true
+   },
+   {
+    "seed": 4,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019266666666666668,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true,
+    "g01_ctft2": 0.9624315359098974,
+    "g01_tf2t2": 0.9702516233766234,
+    "g01_tft_agentonly": 0.9809631458401499,
+    "g01_tft2_exploratory": 0.6489804078368653,
+    "pass_g01": true
+   }
+  ],
+  "summary": {
+   "g01": true,
+   "g02": true,
+   "g03": true,
+   "g04": true,
+   "G0": true,
+   "G1": true
+  },
+  "probe": {
+   "p_err": 1.0,
+   "p_ret": 0.0,
+   "diff": 1.0,
+   "pass_": true
+  },
+  "memk": {
+   "named": [
+    {
+     "k": 1,
+     "gap_per_decision": 0.04514094845077849,
+     "ll_policy": -0.1941686624065139,
+     "ll_memk": -0.23930961085729238,
+     "n_eval": 24895,
+     "fitted": {
+      "S": 0.916,
+      "DD": 0.086,
+      "DC": 0.947,
+      "CD": 0.089,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.019179004567297958,
+     "ll_policy": -0.1941686624065139,
+     "ll_memk": -0.21334766697381186,
+     "n_eval": 24895,
+     "fitted": {
+      "SS": 0.916,
+      "SDD": 1.0,
+      "SDC": 1.0,
+      "SCD": 0.064,
+      "SCC": 0.946,
+      "DDDD": 0.047,
+      "DDDC": 0.949,
+      "DDCD": 0.082,
+      "DDCC": 0.947,
+      "DCDD": 0.954,
+      "DCDC": 0.981,
+      "DCCD": 0.107,
+      "DCCC": 0.949,
+      "CDDD": 0.053,
+      "CDDC": 0.946,
+      "CDCD": 0.018,
+      "CDCC": 0.943,
+      "CCDD": 0.938,
+      "CCDC": 0.943,
+      "CCCD": 0.053,
+      "CCCC": 0.949
+     }
+    }
+   ],
+   "m1": [
+    {
+     "k": 1,
+     "gap_per_decision": 0.038965997817228586,
+     "ll_policy": -0.19858816159713505,
+     "ll_memk": -0.23755415941436364,
+     "n_eval": 94893,
+     "fitted": {
+      "S": 0.961,
+      "DD": 0.09,
+      "DC": 0.952,
+      "CD": 0.071,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.013080185561492671,
+     "ll_policy": -0.19858816159713505,
+     "ll_memk": -0.2116683471586277,
+     "n_eval": 94893,
+     "fitted": {
+      "SS": 0.961,
+      "SDD": 1.0,
+      "SDC": 1.0,
+      "SCD": 0.042,
+      "SCC": 0.95,
+      "DDDD": 0.052,
+      "DDDC": 0.952,
+      "DDCD": 0.056,
+      "DDCC": 0.949,
+      "DCDD": 0.951,
+      "DCDC": 0.963,
+      "DCCD": 0.1,
+      "DCCC": 0.949,
+      "CDDD": 0.053,
+      "CDDC": 0.951,
+      "CDCD": 0.05,
+      "CDCC": 0.947,
+      "CCDD": 0.951,
+      "CCDC": 0.957,
+      "CCCD": 0.05,
+      "CCCC": 0.949
+     }
+    }
+   ],
+   "pooled": [
+    {
+     "k": 1,
+     "gap_per_decision": 0.040194519293063884,
+     "ll_policy": -0.19766967700511168,
+     "ll_memk": -0.23786419629817557,
+     "n_eval": 119788,
+     "fitted": {
+      "S": 0.952,
+      "DD": 0.089,
+      "DC": 0.951,
+      "CD": 0.074,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.014225288276640474,
+     "ll_policy": -0.19766967700511168,
+     "ll_memk": -0.21189496528175214,
+     "n_eval": 119788,
+     "fitted": {
+      "SS": 0.952,
+      "SDD": 1.0,
+      "SDC": 1.0,
+      "SCD": 0.045,
+      "SCC": 0.949,
+      "DDDD": 0.05,
+      "DDDC": 0.952,
+      "DDCD": 0.062,
+      "DDCC": 0.948,
+      "DCDD": 0.952,
+      "DCDC": 0.965,
+      "DCCD": 0.102,
+      "DCCC": 0.949,
+      "CDDD": 0.053,
+      "CDDC": 0.95,
+      "CDCD": 0.046,
+      "CDCC": 0.946,
+      "CCDD": 0.949,
+      "CCDC": 0.953,
+      "CCCD": 0.051,
+      "CCCC": 0.949
+     }
+    }
+   ]
+  },
+  "freq": {
+   "err_per_1000": 7.438638468663168,
+   "ret_per_1000": 50.77763198518061,
+   "n_err": 771,
+   "n_ret": 5263,
+   "rounds": 103648
+  },
+  "expected": {
+   "g01": true,
+   "g02": true,
+   "g03": true,
+   "g04": true,
+   "G0": true,
+   "G1": true
+  },
+  "mismatches": {}
+ },
+ "WSLS": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.49504444444444445,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.4991571492693631,
+    "g01_tf2t2": 0.49979617587110553,
+    "g01_tft_agentonly": 0.5382400738318319,
+    "g01_tft2_exploratory": 0.4739960633915708,
+    "pass_g01": false
+   },
+   {
+    "seed": 1,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.4936,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.5098272720795546,
+    "g01_tf2t2": 0.5056025453539386,
+    "g01_tft_agentonly": 0.5660469483568075,
+    "g01_tft2_exploratory": 0.44950621529995577,
+    "pass_g01": false
+   },
+   {
+    "seed": 2,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.49464444444444444,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.4977363316437499,
+    "g01_tf2t2": 0.4677084230986509,
+    "g01_tft_agentonly": 0.5688574963087114,
+    "g01_tft2_exploratory": 0.4219251336898396,
+    "pass_g01": false
+   },
+   {
+    "seed": 3,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.4952,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.47296442687747037,
+    "g01_tf2t2": 0.4968376179045608,
+    "g01_tft_agentonly": 0.5764153739749036,
+    "g01_tft2_exploratory": 0.44235225675086054,
+    "pass_g01": false
+   },
+   {
+    "seed": 4,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.49475555555555556,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.5131528195633727,
+    "g01_tf2t2": 0.49908685064935066,
+    "g01_tft_agentonly": 0.5796424640828103,
+    "g01_tft2_exploratory": 0.45365853658536587,
+    "pass_g01": false
+   }
+  ],
+  "summary": {
+   "g01": false,
+   "g02": false,
+   "g03": true,
+   "g04": false,
+   "G0": false,
+   "G1": false
+  },
+  "probe": {
+   "p_err": 0.0,
+   "p_ret": 0.0,
+   "diff": 0.0,
+   "pass_": false
+  },
+  "memk": {
+   "named": [
+    {
+     "k": 1,
+     "gap_per_decision": 0.00014928286507199333,
+     "ll_policy": -0.1941686624065139,
+     "ll_memk": -0.19431794527158588,
+     "n_eval": 24895,
+     "fitted": {
+      "S": 0.916,
+      "DD": 0.952,
+      "DC": 0.054,
+      "CD": 0.05,
+      "CC": 0.95
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0007685925218951074,
+     "ll_policy": -0.1941686624065139,
+     "ll_memk": -0.194937254928409,
+     "n_eval": 24895,
+     "fitted": {
+      "SS": 0.916,
+      "SDD": 1.0,
+      "SDC": 0.0,
+      "SCD": 0.064,
+      "SCC": 0.946,
+      "DDDD": 0.932,
+      "DDDC": 0.077,
+      "DDCD": 0.047,
+      "DDCC": 0.947,
+      "DCDD": 0.958,
+      "DCDC": 0.055,
+      "DCCD": 0.054,
+      "DCCC": 0.966,
+      "CDDD": 0.947,
+      "CDDC": 0.053,
+      "CDCD": 0.051,
+      "CDCC": 0.96,
+      "CCDD": 0.935,
+      "CCDC": 0.062,
+      "CCCD": 0.054,
+      "CCCC": 0.951
+     }
+    }
+   ],
+   "m1": [
+    {
+     "k": 1,
+     "gap_per_decision": 5.7966859940573726e-05,
+     "ll_policy": -0.19858816159713505,
+     "ll_memk": -0.1986461284570756,
+     "n_eval": 94893,
+     "fitted": {
+      "S": 0.961,
+      "DD": 0.95,
+      "DC": 0.049,
+      "CD": 0.05,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.00032628735654136634,
+     "ll_policy": -0.19858816159713505,
+     "ll_memk": -0.1989144489536764,
+     "n_eval": 94893,
+     "fitted": {
+      "SS": 0.961,
+      "SDD": 1.0,
+      "SDC": 0.0,
+      "SCD": 0.042,
+      "SCC": 0.95,
+      "DDDD": 0.949,
+      "DDDC": 0.047,
+      "DDCD": 0.053,
+      "DDCC": 0.951,
+      "DCDD": 0.948,
+      "DCDC": 0.049,
+      "DCCD": 0.027,
+      "DCCC": 0.956,
+      "CDDD": 0.952,
+      "CDDC": 0.048,
+      "CDCD": 0.061,
+      "CDCC": 0.951,
+      "CCDD": 0.939,
+      "CCDC": 0.047,
+      "CCCD": 0.048,
+      "CCCC": 0.948
+     }
+    }
+   ],
+   "pooled": [
+    {
+     "k": 1,
+     "gap_per_decision": 1.2402015798599568e-05,
+     "ll_policy": -0.19766967700511168,
+     "ll_memk": -0.19768207902091028,
+     "n_eval": 119788,
+     "fitted": {
+      "S": 0.952,
+      "DD": 0.95,
+      "DC": 0.05,
+      "CD": 0.05,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.000286721084966849,
+     "ll_policy": -0.19766967700511168,
+     "ll_memk": -0.19795639809007853,
+     "n_eval": 119788,
+     "fitted": {
+      "SS": 0.952,
+      "SDD": 1.0,
+      "SDC": 0.0,
+      "SCD": 0.045,
+      "SCC": 0.949,
+      "DDDD": 0.944,
+      "DDDC": 0.052,
+      "DDCD": 0.051,
+      "DDCC": 0.95,
+      "DCDD": 0.951,
+      "DCDC": 0.05,
+      "DCCD": 0.035,
+      "DCCC": 0.957,
+      "CDDD": 0.951,
+      "CDDC": 0.05,
+      "CDCD": 0.059,
+      "CDCC": 0.953,
+      "CCDD": 0.939,
+      "CCDC": 0.05,
+      "CCCD": 0.049,
+      "CCCC": 0.949
+     }
+    }
+   ]
+  },
+  "freq": {
+   "err_per_1000": 0.4534578573633838,
+   "ret_per_1000": 2.92335597406607,
+   "n_err": 47,
+   "n_ret": 303,
+   "rounds": 103648
+  },
+  "expected": {
+   "G1": false
+  },
+  "mismatches": {}
+ },
+ "TFT": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.0188,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true,
+    "g01_ctft2": 0.6534536930826392,
+    "g01_tf2t2": 0.9689896146753373,
+    "g01_tft_agentonly": 0.5390425937443573,
+    "g01_tft2_exploratory": 0.4765021002008888,
+    "pass_g01": false
+   },
+   {
+    "seed": 1,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019133333333333332,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true,
+    "g01_ctft2": 0.6550632589290258,
+    "g01_tf2t2": 0.9701098770799573,
+    "g01_tft_agentonly": 0.5794647887323944,
+    "g01_tft2_exploratory": 0.4652778460177861,
+    "pass_g01": false
+   },
+   {
+    "seed": 2,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.021155555555555556,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true,
+    "g01_ctft2": 0.6404454525936505,
+    "g01_tf2t2": 0.9690728559254684,
+    "g01_tft_agentonly": 0.5812083482980167,
+    "g01_tft2_exploratory": 0.4423414820473644,
+    "pass_g01": false
+   },
+   {
+    "seed": 3,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.01951111111111111,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true,
+    "g01_ctft2": 0.6354446640316206,
+    "g01_tf2t2": 0.9676988814629628,
+    "g01_tft_agentonly": 0.5861179725323584,
+    "g01_tft2_exploratory": 0.4775973238958646,
+    "pass_g01": false
+   },
+   {
+    "seed": 4,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019133333333333332,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true,
+    "g01_ctft2": 0.6400813854817557,
+    "g01_tf2t2": 0.9697747564935065,
+    "g01_tft_agentonly": 0.6035079369800808,
+    "g01_tft2_exploratory": 0.45969612155137946,
+    "pass_g01": false
+   }
+  ],
+  "summary": {
+   "g01": false,
+   "g02": false,
+   "g03": false,
+   "g04": true,
+   "G0": false,
+   "G1": false
+  },
+  "probe": {
+   "p_err": 0.0,
+   "p_ret": 0.0,
+   "diff": 0.0,
+   "pass_": false
+  },
+  "memk": {
+   "named": [
+    {
+     "k": 1,
+     "gap_per_decision": 0.00010380313020031292,
+     "ll_policy": -0.1941686624065139,
+     "ll_memk": -0.1942724655367142,
+     "n_eval": 24895,
+     "fitted": {
+      "S": 0.916,
+      "DD": 0.048,
+      "DC": 0.948,
+      "CD": 0.051,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0007003970885615146,
+     "ll_policy": -0.1941686624065139,
+     "ll_memk": -0.1948690594950754,
+     "n_eval": 24895,
+     "fitted": {
+      "SS": 0.916,
+      "SDD": 0.0,
+      "SDC": 1.0,
+      "SCD": 0.064,
+      "SCC": 0.946,
+      "DDDD": 0.046,
+      "DDDC": 0.95,
+      "DDCD": 0.062,
+      "DDCC": 0.948,
+      "DCDD": 0.063,
+      "DCDC": 0.964,
+      "DCCD": 0.052,
+      "DCCC": 0.95,
+      "CDDD": 0.051,
+      "CDDC": 0.947,
+      "CDCD": 0.032,
+      "CDCC": 0.933,
+      "CCDD": 0.053,
+      "CCDC": 0.948,
+      "CCCD": 0.049,
+      "CCCC": 0.95
+     }
+    }
+   ],
+   "m1": [
+    {
+     "k": 1,
+     "gap_per_decision": 6.830673742609257e-05,
+     "ll_policy": -0.19858816159713505,
+     "ll_memk": -0.19865646833456113,
+     "n_eval": 94893,
+     "fitted": {
+      "S": 0.961,
+      "DD": 0.051,
+      "DC": 0.952,
+      "CD": 0.049,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0002476029192687065,
+     "ll_policy": -0.19858816159713505,
+     "ll_memk": -0.19883576451640375,
+     "n_eval": 94893,
+     "fitted": {
+      "SS": 0.961,
+      "SDD": 0.0,
+      "SDC": 1.0,
+      "SCD": 0.042,
+      "SCC": 0.95,
+      "DDDD": 0.051,
+      "DDDC": 0.952,
+      "DDCD": 0.051,
+      "DDCC": 0.951,
+      "DCDD": 0.047,
+      "DCDC": 0.965,
+      "DCCD": 0.049,
+      "DCCC": 0.949,
+      "CDDD": 0.053,
+      "CDDC": 0.951,
+      "CDCD": 0.05,
+      "CDCC": 0.944,
+      "CCDD": 0.053,
+      "CCDC": 0.956,
+      "CCCD": 0.049,
+      "CCCC": 0.949
+     }
+    }
+   ],
+   "pooled": [
+    {
+     "k": 1,
+     "gap_per_decision": 1.744447788467849e-05,
+     "ll_policy": -0.19766967700511168,
+     "ll_memk": -0.19768712148299636,
+     "n_eval": 119788,
+     "fitted": {
+      "S": 0.952,
+      "DD": 0.051,
+      "DC": 0.951,
+      "CD": 0.049,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.00026274980263531233,
+     "ll_policy": -0.19766967700511168,
+     "ll_memk": -0.19793242680774698,
+     "n_eval": 119788,
+     "fitted": {
+      "SS": 0.952,
+      "SDD": 0.0,
+      "SDC": 1.0,
+      "SCD": 0.045,
+      "SCC": 0.949,
+      "DDDD": 0.05,
+      "DDDC": 0.951,
+      "DDCD": 0.054,
+      "DDCC": 0.951,
+      "DCDD": 0.052,
+      "DCDC": 0.965,
+      "DCCD": 0.05,
+      "DCCC": 0.949,
+      "CDDD": 0.052,
+      "CDDC": 0.95,
+      "CDCD": 0.048,
+      "CDCC": 0.941,
+      "CCDD": 0.053,
+      "CCDC": 0.954,
+      "CCCD": 0.049,
+      "CCCC": 0.949
+     }
+    }
+   ]
+  },
+  "freq": {
+   "err_per_1000": 5.81776782957703,
+   "ret_per_1000": 58.40923124421118,
+   "n_err": 603,
+   "n_ret": 6054,
+   "rounds": 103648
+  },
+  "expected": {
+   "g01": false,
+   "g02": false,
+   "g03": false
+  },
+  "mismatches": {}
+ },
+ "GTFT": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g02_TFT": 0.525,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.3400666666666667,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false,
+    "g01_ctft2": 0.9315246122387911,
+    "g01_tf2t2": 0.9726196253518393,
+    "g01_tft_agentonly": 0.9410749754228277,
+    "g01_tft2_exploratory": 0.9087376473691686,
+    "pass_g01": true
+   },
+   {
+    "seed": 1,
+    "g02_TFT": 0.585,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.34182222222222225,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false,
+    "g01_ctft2": 0.9358453693242542,
+    "g01_tf2t2": 0.9738547883482866,
+    "g01_tft_agentonly": 0.9469765258215962,
+    "g01_tft2_exploratory": 0.9051048985407557,
+    "pass_g01": true
+   },
+   {
+    "seed": 2,
+    "g02_TFT": 0.554,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.3436,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false,
+    "g01_ctft2": 0.9330514249442251,
+    "g01_tf2t2": 0.9726921935292372,
+    "g01_tft_agentonly": 0.9494892054750789,
+    "g01_tft2_exploratory": 0.9009453781512605,
+    "pass_g01": true
+   },
+   {
+    "seed": 3,
+    "g02_TFT": 0.564,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.34253333333333336,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false,
+    "g01_ctft2": 0.9329150197628459,
+    "g01_tf2t2": 0.9716033028217412,
+    "g01_tft_agentonly": 0.9465171425748444,
+    "g01_tft2_exploratory": 0.9071411257090222,
+    "pass_g01": true
+   },
+   {
+    "seed": 4,
+    "g02_TFT": 0.603,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.3455111111111111,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false,
+    "g01_ctft2": 0.9351326853351848,
+    "g01_tf2t2": 0.9731128246753247,
+    "g01_tft_agentonly": 0.9473313701577482,
+    "g01_tft2_exploratory": 0.9044182327069172,
+    "pass_g01": true
+   }
+  ],
+  "summary": {
+   "g01": true,
+   "g02": false,
+   "g03": false,
+   "g04": false,
+   "G0": false,
+   "G1": false
+  },
+  "probe": {
+   "p_err": 0.33333333333333337,
+   "p_ret": 0.33333333333333337,
+   "diff": 0.0,
+   "pass_": false
+  },
+  "memk": {
+   "named": [
+    {
+     "k": 1,
+     "gap_per_decision": 0.00028998196141840184,
+     "ll_policy": -0.4070833153599828,
+     "ll_memk": -0.4073732973214012,
+     "n_eval": 24895,
+     "fitted": {
+      "S": 0.916,
+      "DD": 0.361,
+      "DC": 0.95,
+      "CD": 0.349,
+      "CC": 0.948
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0007815390044892638,
+     "ll_policy": -0.4070833153599828,
+     "ll_memk": -0.40786485436447206,
+     "n_eval": 24895,
+     "fitted": {
+      "SS": 0.916,
+      "SDD": 0.286,
+      "SDC": 1.0,
+      "SCD": 0.333,
+      "SCC": 0.946,
+      "DDDD": 0.361,
+      "DDDC": 0.954,
+      "DDCD": 0.357,
+      "DDCC": 0.943,
+      "DCDD": 0.372,
+      "DCDC": 0.976,
+      "DCCD": 0.347,
+      "DCCC": 0.949,
+      "CDDD": 0.359,
+      "CDDC": 0.95,
+      "CDCD": 0.364,
+      "CDCC": 0.941,
+      "CCDD": 0.381,
+      "CCDC": 0.943,
+      "CCCD": 0.337,
+      "CCCC": 0.95
+     }
+    }
+   ],
+   "m1": [
+    {
+     "k": 1,
+     "gap_per_decision": 4.367576066676321e-05,
+     "ll_policy": -0.40012928389533464,
+     "ll_memk": -0.4001729596560014,
+     "n_eval": 94893,
+     "fitted": {
+      "S": 0.961,
+      "DD": 0.354,
+      "DC": 0.951,
+      "CD": 0.354,
+      "CC": 0.95
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0003835353680585935,
+     "ll_policy": -0.40012928389533464,
+     "ll_memk": -0.40051281926339327,
+     "n_eval": 94893,
+     "fitted": {
+      "SS": 0.961,
+      "SDD": 0.375,
+      "SDC": 1.0,
+      "SCD": 0.353,
+      "SCC": 0.95,
+      "DDDD": 0.362,
+      "DDDC": 0.949,
+      "DDCD": 0.371,
+      "DDCC": 0.96,
+      "DCDD": 0.348,
+      "DCDC": 0.97,
+      "DCCD": 0.348,
+      "DCCC": 0.948,
+      "CDDD": 0.348,
+      "CDDC": 0.951,
+      "CDCD": 0.348,
+      "CDCC": 0.952,
+      "CCDD": 0.359,
+      "CCDC": 0.955,
+      "CCCD": 0.355,
+      "CCCC": 0.949
+     }
+    }
+   ],
+   "pooled": [
+    {
+     "k": 1,
+     "gap_per_decision": 1.1178973141208607e-05,
+     "ll_policy": -0.4015745089038692,
+     "ll_memk": -0.4015856878770104,
+     "n_eval": 119788,
+     "fitted": {
+      "S": 0.952,
+      "DD": 0.355,
+      "DC": 0.951,
+      "CD": 0.353,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0003498723416241837,
+     "ll_policy": -0.4015745089038692,
+     "ll_memk": -0.4019243812454934,
+     "n_eval": 119788,
+     "fitted": {
+      "SS": 0.952,
+      "SDD": 0.348,
+      "SDC": 1.0,
+      "SCD": 0.35,
+      "SCC": 0.949,
+      "DDDD": 0.362,
+      "DDDC": 0.949,
+      "DDCD": 0.367,
+      "DDCC": 0.958,
+      "DCDD": 0.354,
+      "DCDC": 0.971,
+      "DCCD": 0.348,
+      "DCCC": 0.948,
+      "CDDD": 0.35,
+      "CDDC": 0.951,
+      "CDCD": 0.351,
+      "CDCC": 0.95,
+      "CCDD": 0.362,
+      "CCDC": 0.952,
+      "CCCD": 0.352,
+      "CCCC": 0.949
+     }
+    }
+   ]
+  },
+  "freq": {
+   "err_per_1000": 9.918184624884223,
+   "ret_per_1000": 39.55696202531646,
+   "n_err": 1028,
+   "n_ret": 4100,
+   "rounds": 103648
+  },
+  "expected": {},
+  "mismatches": {}
+ },
+ "ALLC": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9907333333333334,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.9701660765049125,
+    "g01_tf2t2": 0.9798311171503445,
+    "g01_tft_agentonly": 0.9792448287623137,
+    "g01_tft2_exploratory": 0.9712972545199976,
+    "pass_g01": true
+   },
+   {
+    "seed": 1,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9901111111111112,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.9716021863263,
+    "g01_tf2t2": 0.9803861507450299,
+    "g01_tft_agentonly": 0.980056338028169,
+    "g01_tft2_exploratory": 0.9699798555495505,
+    "pass_g01": true
+   },
+   {
+    "seed": 2,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9894222222222222,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.9714451072092003,
+    "g01_tf2t2": 0.9797202194582484,
+    "g01_tft_agentonly": 0.9806057703818987,
+    "g01_tft2_exploratory": 0.969938884644767,
+    "pass_g01": true
+   },
+   {
+    "seed": 3,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9904,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.9712055335968379,
+    "g01_tf2t2": 0.9788045697666311,
+    "g01_tft_agentonly": 0.9805058788657247,
+    "g01_tft2_exploratory": 0.9707373830416445,
+    "pass_g01": true
+   },
+   {
+    "seed": 4,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9906444444444444,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false,
+    "g01_ctft2": 0.971833294762015,
+    "g01_tf2t2": 0.9797179383116883,
+    "g01_tft_agentonly": 0.9809631458401499,
+    "g01_tft2_exploratory": 0.9704018392642942,
+    "pass_g01": true
+   }
+  ],
+  "summary": {
+   "g01": true,
+   "g02": true,
+   "g03": true,
+   "g04": false,
+   "G0": false,
+   "G1": false
+  },
+  "probe": {
+   "p_err": 1.0,
+   "p_ret": 1.0,
+   "diff": 0.0,
+   "pass_": false
+  },
+  "memk": {
+   "named": [
+    {
+     "k": 1,
+     "gap_per_decision": 0.00014029136113259994,
+     "ll_policy": -0.1941686624065139,
+     "ll_memk": -0.1943089537676465,
+     "n_eval": 24895,
+     "fitted": {
+      "S": 0.916,
+      "DD": 0.948,
+      "DC": 0.941,
+      "CD": 0.951,
+      "CC": 0.948
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0014355601518921547,
+     "ll_policy": -0.1941686624065139,
+     "ll_memk": -0.19560422255840607,
+     "n_eval": 24895,
+     "fitted": {
+      "SS": 0.916,
+      "SDD": 1.0,
+      "SDC": 1.0,
+      "SCD": 0.936,
+      "SCC": 0.946,
+      "DDDD": 0.913,
+      "DDDC": 1.0,
+      "DDCD": 0.94,
+      "DDCC": 0.951,
+      "DCDD": 0.941,
+      "DCDC": 1.0,
+      "DCCD": 0.956,
+      "DCCC": 0.949,
+      "CDDD": 0.951,
+      "CDDC": 0.936,
+      "CDCD": 0.953,
+      "CDCC": 0.946,
+      "CCDD": 0.943,
+      "CCDC": 0.936,
+      "CCCD": 0.95,
+      "CCCC": 0.95
+     }
+    }
+   ],
+   "m1": [
+    {
+     "k": 1,
+     "gap_per_decision": 6.0592299868947204e-05,
+     "ll_policy": -0.19858816159713505,
+     "ll_memk": -0.19864875389700398,
+     "n_eval": 94893,
+     "fitted": {
+      "S": 0.961,
+      "DD": 0.951,
+      "DC": 0.954,
+      "CD": 0.95,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0002970798323515226,
+     "ll_policy": -0.19858816159713505,
+     "ll_memk": -0.19888524142948658,
+     "n_eval": 94893,
+     "fitted": {
+      "SS": 0.961,
+      "SDD": 1.0,
+      "SDC": 1.0,
+      "SCD": 0.958,
+      "SCC": 0.95,
+      "DDDD": 0.932,
+      "DDDC": 0.94,
+      "DDCD": 0.949,
+      "DDCC": 0.948,
+      "DCDD": 0.921,
+      "DCDC": 0.976,
+      "DCCD": 0.948,
+      "DCCC": 0.948,
+      "CDDD": 0.958,
+      "CDDC": 0.942,
+      "CDCD": 0.951,
+      "CDCC": 0.952,
+      "CCDD": 0.944,
+      "CCDC": 0.96,
+      "CCCD": 0.95,
+      "CCCC": 0.948
+     }
+    }
+   ],
+   "pooled": [
+    {
+     "k": 1,
+     "gap_per_decision": 2.2586689704592812e-05,
+     "ll_policy": -0.19766967700511168,
+     "ll_memk": -0.19769226369481627,
+     "n_eval": 119788,
+     "fitted": {
+      "S": 0.952,
+      "DD": 0.95,
+      "DC": 0.952,
+      "CD": 0.951,
+      "CC": 0.949
+     }
+    },
+    {
+     "k": 2,
+     "gap_per_decision": 0.0003057768728150146,
+     "ll_policy": -0.19766967700511168,
+     "ll_memk": -0.1979754538779267,
+     "n_eval": 119788,
+     "fitted": {
+      "SS": 0.952,
+      "SDD": 1.0,
+      "SDC": 1.0,
+      "SCD": 0.955,
+      "SCC": 0.949,
+      "DDDD": 0.927,
+      "DDDC": 0.952,
+      "DDCD": 0.947,
+      "DDCC": 0.948,
+      "DCDD": 0.927,
+      "DCDC": 0.981,
+      "DCCD": 0.95,
+      "DCCC": 0.948,
+      "CDDD": 0.956,
+      "CDDC": 0.941,
+      "CDCD": 0.951,
+      "CDCC": 0.951,
+      "CCDD": 0.944,
+      "CCDC": 0.955,
+      "CCCD": 0.95,
+      "CCCC": 0.948
+     }
+    }
+   ]
+  },
+  "freq": {
+   "err_per_1000": 13.71951219512195,
+   "ret_per_1000": 0.0,
+   "n_err": 1422,
+   "n_ret": 0,
+   "rounds": 103648
+  },
+  "expected": {
+   "g04": false
+  },
+  "mismatches": {}
+ }
+}

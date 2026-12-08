@@ -1,0 +1,101 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='600' height='330' viewBox='0 0 600 330'>
+<title>F7 v8-A.1 normalised shift with controls</title>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='16.0' y='24.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>F7. Swapping one context direction d transfers the gate (v8-A.1, seeds 10–14)</text>
+<text x='16.0' y='42.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Pair-averaged values; dots = seeds, bars = mean; dashed = locked threshold. H_A1, H_A2: 5/5 each.</text>
+<line x1='62.0' y1='243.8' x2='584.0' y2='243.8' stroke='#e4e3df' stroke-width='1'/>
+<text x='56.0' y='247.8' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.00</text>
+<line x1='62.0' y1='203.4' x2='584.0' y2='203.4' stroke='#e4e3df' stroke-width='1'/>
+<text x='56.0' y='207.4' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.25</text>
+<line x1='62.0' y1='163.0' x2='584.0' y2='163.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='56.0' y='167.0' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.50</text>
+<line x1='62.0' y1='122.6' x2='584.0' y2='122.6' stroke='#e4e3df' stroke-width='1'/>
+<text x='56.0' y='126.6' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.75</text>
+<line x1='62.0' y1='82.2' x2='584.0' y2='82.2' stroke='#e4e3df' stroke-width='1'/>
+<text x='56.0' y='86.2' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>1.00</text>
+<text x='22.0' y='163.0' font-size='11' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif' transform='rotate(-90 22 163.0)'>value</text>
+<text x='192.5' y='306.0' font-size='10' fill='#0b0b0b' text-anchor='middle' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>H_A1: insert hostility (ALLD → TFT)</text>
+<path d='M88.1,243.8 L88.1,86.1 Q88.1,82.1 92.1,82.1 L120.6,82.1 Q124.6,82.1 124.6,86.1 L124.6,243.8 Z' fill='#2a78d6'/>
+<circle cx='94.4' cy='81.6' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='100.6' cy='82.2' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='106.9' cy='82.2' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='113.2' cy='82.2' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='119.4' cy='82.1' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<line x1='86.1' y1='130.7' x2='126.6' y2='130.7' stroke='#e34948' stroke-width='1.3' stroke-dasharray='4 2'/>
+<text x='106.4' y='274.0' font-size='8.5' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>NS</text>
+<text x='106.4' y='286.0' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>≥ 0.7</text>
+<text x='106.4' y='76.1' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>1.001</text>
+<path d='M140.3,243.8 L140.3,242.3 Q140.3,240.7 141.9,240.7 L175.3,240.7 Q176.8,240.7 176.8,242.3 L176.8,243.8 Z' fill='#8a8984'/>
+<circle cx='146.6' cy='240.7' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='152.8' cy='239.3' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='159.1' cy='240.9' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='165.4' cy='242.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='171.6' cy='239.9' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<line x1='138.3' y1='211.5' x2='178.8' y2='211.5' stroke='#52514e' stroke-width='1.3' stroke-dasharray='4 2'/>
+<text x='158.6' y='274.0' font-size='8.5' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>random</text>
+<text x='158.6' y='286.0' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>|NS| ≤ 0.2</text>
+<text x='158.6' y='234.7' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.019</text>
+<rect x='192.5' y='243.8' width='36.5' height='0.1' rx='0' fill='#8a8984' stroke='none' stroke-width='1'/>
+<circle cx='198.8' cy='244.2' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='205.0' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='211.3' cy='244.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='217.6' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='223.8' cy='243.9' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<line x1='190.5' y1='195.3' x2='231.0' y2='195.3' stroke='#52514e' stroke-width='1.3' stroke-dasharray='4 2'/>
+<text x='210.8' y='274.0' font-size='8.5' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>orthog.</text>
+<text x='210.8' y='286.0' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>NS ≤ 0.3</text>
+<text x='210.8' y='237.8' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>-0.001</text>
+<path d='M244.7,243.8 L244.7,243.8 Q244.7,243.8 244.7,243.8 L281.2,243.8 Q281.2,243.8 281.2,243.8 L281.2,243.8 Z' fill='#8a8984'/>
+<circle cx='251.0' cy='243.7' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='257.2' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='263.5' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='269.8' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='276.0' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<line x1='242.7' y1='227.7' x2='283.2' y2='227.7' stroke='#52514e' stroke-width='1.3' stroke-dasharray='4 2'/>
+<text x='263.0' y='274.0' font-size='8.5' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>invariance</text>
+<text x='263.0' y='286.0' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>|ΔP| ≤ 0.1</text>
+<text x='263.0' y='237.8' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.000</text>
+<text x='453.5' y='306.0' font-size='10' fill='#0b0b0b' text-anchor='middle' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>H_A2: insert friendliness (TFT → ALLD)</text>
+<path d='M349.1,243.8 L349.1,86.1 Q349.1,82.1 353.1,82.1 L381.6,82.1 Q385.6,82.1 385.6,86.1 L385.6,243.8 Z' fill='#2a78d6'/>
+<circle cx='355.4' cy='81.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='361.6' cy='82.2' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='367.9' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='374.2' cy='82.2' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='380.4' cy='82.1' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<line x1='347.1' y1='130.7' x2='387.6' y2='130.7' stroke='#e34948' stroke-width='1.3' stroke-dasharray='4 2'/>
+<text x='367.4' y='274.0' font-size='8.5' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>NS</text>
+<text x='367.4' y='286.0' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>≥ 0.7</text>
+<text x='367.4' y='76.1' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>1.001</text>
+<path d='M401.3,243.8 L401.3,243.2 Q401.3,242.5 401.9,242.5 L437.2,242.5 Q437.8,242.5 437.8,243.2 L437.8,243.8 Z' fill='#8a8984'/>
+<circle cx='407.6' cy='241.4' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='413.8' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='420.1' cy='243.1' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='426.4' cy='243.2' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='432.6' cy='241.2' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<line x1='399.3' y1='211.5' x2='439.8' y2='211.5' stroke='#52514e' stroke-width='1.3' stroke-dasharray='4 2'/>
+<text x='419.6' y='274.0' font-size='8.5' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>random</text>
+<text x='419.6' y='286.0' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>|NS| ≤ 0.2</text>
+<text x='419.6' y='236.5' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.008</text>
+<rect x='453.5' y='243.8' width='36.5' height='0.1' rx='0' fill='#8a8984' stroke='none' stroke-width='1'/>
+<circle cx='459.8' cy='244.4' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='466.0' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='472.3' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='478.6' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='484.8' cy='243.9' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<line x1='451.5' y1='195.3' x2='492.0' y2='195.3' stroke='#52514e' stroke-width='1.3' stroke-dasharray='4 2'/>
+<text x='471.8' y='274.0' font-size='8.5' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>orthog.</text>
+<text x='471.8' y='286.0' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>NS ≤ 0.3</text>
+<text x='471.8' y='237.8' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>-0.001</text>
+<path d='M505.7,243.8 L505.7,243.8 Q505.7,243.8 505.7,243.8 L542.2,243.8 Q542.2,243.8 542.2,243.8 L542.2,243.8 Z' fill='#8a8984'/>
+<circle cx='512.0' cy='243.7' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='518.2' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='524.5' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='530.8' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='537.0' cy='243.8' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<line x1='503.7' y1='227.7' x2='544.2' y2='227.7' stroke='#52514e' stroke-width='1.3' stroke-dasharray='4 2'/>
+<text x='524.0' y='274.0' font-size='8.5' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>invariance</text>
+<text x='524.0' y='286.0' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>|ΔP| ≤ 0.1</text>
+<text x='524.0' y='237.8' font-size='8.5' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.000</text>
+<line x1='62.0' y1='243.8' x2='584.0' y2='243.8' stroke='#52514e' stroke-width='1'/>
+<text x='16.0' y='324.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Post hoc: ≥98.6% of each donor–recipient difference lies along d, so the d-swap ≈ full-state swap.</text>
+</svg>

@@ -1,0 +1,171 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='376' viewBox='0 0 860 376'>
+<title>F4 battery agreement per candidate</title>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='16.0' y='24.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>F4. Agreement of the agents' battery actions with each candidate rule, confirmatory seeds 10–14</text>
+<text x='16.0' y='42.0' font-size='10' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Left: natural suffix set (≥1 per 10⁴ rounds, 281–289 suffixes). Right: R*/CTFT disagreement set D* ∩ natural (34–36 suffixes).</text>
+<text x='140.0' y='62.0' font-size='10.5' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>natural set</text>
+<line x1='140.0' y1='70.0' x2='140.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='140.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.00</text>
+<line x1='215.0' y1='70.0' x2='215.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='215.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.25</text>
+<line x1='290.0' y1='70.0' x2='290.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='290.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.50</text>
+<line x1='365.0' y1='70.0' x2='365.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='365.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.75</text>
+<line x1='440.0' y1='70.0' x2='440.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='440.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>1.00</text>
+<line x1='410.0' y1='68.0' x2='410.0' y2='286.0' stroke='#0b0b0b' stroke-width='1.2' stroke-dasharray='4 3'/>
+<text x='410.0' y='314.0' font-size='9' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>H*_main: R* ≥ 0.90</text>
+<path d='M140.0,76.0 L426.9,76.0 Q430.9,76.0 430.9,80.0 L430.9,84.0 Q430.9,88.0 426.9,88.0 L140.0,88.0 Z' fill='#2a78d6'/>
+<circle cx='426.5' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='428.3' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='429.4' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='439.0' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='431.5' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='86.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.97</text>
+<text x='132.0' y='86.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>R*</text>
+<path d='M140.0,100.0 L395.6,100.0 Q399.6,100.0 399.6,104.0 L399.6,108.0 Q399.6,112.0 395.6,112.0 L140.0,112.0 Z' fill='#eb6834'/>
+<circle cx='392.2' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='400.5' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='395.6' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='403.3' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='406.2' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='110.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.87</text>
+<text x='132.0' y='110.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>CTFT</text>
+<path d='M140.0,124.0 L392.4,124.0 Q396.4,124.0 396.4,128.0 L396.4,132.0 Q396.4,136.0 392.4,136.0 L140.0,136.0 Z' fill='#1baf7a'/>
+<circle cx='391.2' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='394.1' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='394.6' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='404.3' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='397.7' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='134.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.85</text>
+<text x='132.0' y='134.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>IS</text>
+<path d='M140.0,148.0 L317.6,148.0 Q321.6,148.0 321.6,152.0 L321.6,156.0 Q321.6,160.0 317.6,160.0 L140.0,160.0 Z' fill='#8a8984'/>
+<circle cx='317.5' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='323.6' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='317.5' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='323.6' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='325.9' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='158.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.61</text>
+<text x='132.0' y='158.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>TFT</text>
+<path d='M140.0,172.0 L317.6,172.0 Q321.6,172.0 321.6,176.0 L321.6,180.0 Q321.6,184.0 317.6,184.0 L140.0,184.0 Z' fill='#8a8984'/>
+<circle cx='317.5' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='323.6' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='317.5' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='323.6' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='325.9' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='182.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.61</text>
+<text x='132.0' y='182.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>GTFT</text>
+<path d='M140.0,196.0 L311.5,196.0 Q315.5,196.0 315.5,200.0 L315.5,204.0 Q315.5,208.0 311.5,208.0 L140.0,208.0 Z' fill='#8a8984'/>
+<circle cx='313.4' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='317.2' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='311.1' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='316.2' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='319.6' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='206.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.59</text>
+<text x='132.0' y='206.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>WSLS / Pavlov</text>
+<path d='M140.0,220.0 L170.8,220.0 Q174.8,220.0 174.8,224.0 L174.8,228.0 Q174.8,232.0 170.8,232.0 L140.0,232.0 Z' fill='#8a8984'/>
+<circle cx='181.5' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='176.3' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='175.9' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='166.2' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='173.8' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='230.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.12</text>
+<text x='132.0' y='230.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>ALLD</text>
+<path d='M140.0,244.0 L357.7,244.0 Q361.7,244.0 361.7,248.0 L361.7,252.0 Q361.7,256.0 357.7,256.0 L140.0,256.0 Z' fill='#c9c3f0'/>
+<circle cx='357.0' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='365.3' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='357.6' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='362.4' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='366.1' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='254.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.74</text>
+<text x='132.0' y='254.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Remorse†</text>
+<path d='M140.0,268.0 L273.4,268.0 Q277.4,268.0 277.4,272.0 L277.4,276.0 Q277.4,280.0 273.4,280.0 L140.0,280.0 Z' fill='#c9c3f0'/>
+<circle cx='274.9' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='279.9' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='273.1' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='278.5' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='280.5' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='446.0' y='278.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.46</text>
+<text x='132.0' y='278.0' font-size='10' fill='#0b0b0b' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Prudent Pavlov†</text>
+<text x='520.0' y='62.0' font-size='10.5' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>R*/CTFT disagreement set D*</text>
+<line x1='520.0' y1='70.0' x2='520.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='520.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.00</text>
+<line x1='595.0' y1='70.0' x2='595.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='595.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.25</text>
+<line x1='670.0' y1='70.0' x2='670.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='670.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.50</text>
+<line x1='745.0' y1='70.0' x2='745.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='745.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.75</text>
+<line x1='820.0' y1='70.0' x2='820.0' y2='286.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='820.0' y='300.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>1.00</text>
+<line x1='760.0' y1='68.0' x2='760.0' y2='286.0' stroke='#0b0b0b' stroke-width='1.2' stroke-dasharray='4 3'/>
+<text x='760.0' y='314.0' font-size='9' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>H*_main: R* ≥ 0.80</text>
+<line x1='580.0' y1='68.0' x2='580.0' y2='286.0' stroke='#eb6834' stroke-width='1.2' stroke-dasharray='4 3'/>
+<text x='580.0' y='328.0' font-size='9' fill='#0b0b0b' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>CTFT ≤ 0.20</text>
+<path d='M520.0,76.0 L792.2,76.0 Q796.2,76.0 796.2,80.0 L796.2,84.0 Q796.2,88.0 792.2,88.0 L520.0,88.0 Z' fill='#2a78d6'/>
+<circle cx='811.4' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='784.7' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='803.3' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='811.7' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='770.0' cy='82.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='86.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.92</text>
+<path d='M520.0,100.0 L539.8,100.0 Q543.8,100.0 543.8,104.0 L543.8,108.0 Q543.8,112.0 539.8,112.0 L520.0,112.0 Z' fill='#eb6834'/>
+<circle cx='528.6' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='555.3' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='536.7' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='528.3' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='570.0' cy='106.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='110.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.08</text>
+<path d='M520.0,124.0 L699.0,124.0 Q703.0,124.0 703.0,128.0 L703.0,132.0 Q703.0,136.0 699.0,136.0 L520.0,136.0 Z' fill='#1baf7a'/>
+<circle cx='708.6' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='696.5' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='711.7' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='720.0' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='678.3' cy='130.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='134.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.61</text>
+<path d='M520.0,148.0 L539.8,148.0 Q543.8,148.0 543.8,152.0 L543.8,156.0 Q543.8,160.0 539.8,160.0 L520.0,160.0 Z' fill='#8a8984'/>
+<circle cx='528.6' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='555.3' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='536.7' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='528.3' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='570.0' cy='154.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='158.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.08</text>
+<path d='M520.0,172.0 L539.8,172.0 Q543.8,172.0 543.8,176.0 L543.8,180.0 Q543.8,184.0 539.8,184.0 L520.0,184.0 Z' fill='#8a8984'/>
+<circle cx='528.6' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='555.3' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='536.7' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='528.3' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='570.0' cy='178.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='182.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.08</text>
+<path d='M520.0,196.0 L666.9,196.0 Q670.9,196.0 670.9,200.0 L670.9,204.0 Q670.9,208.0 666.9,208.0 L520.0,208.0 Z' fill='#8a8984'/>
+<circle cx='665.7' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='678.8' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='661.7' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='653.3' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='695.0' cy='202.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='206.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.50</text>
+<path d='M520.0,220.0 L539.8,220.0 Q543.8,220.0 543.8,224.0 L543.8,228.0 Q543.8,232.0 539.8,232.0 L520.0,232.0 Z' fill='#8a8984'/>
+<circle cx='528.6' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='555.3' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='536.7' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='528.3' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='570.0' cy='226.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='230.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.08</text>
+<path d='M520.0,244.0 L539.8,244.0 Q543.8,244.0 543.8,248.0 L543.8,252.0 Q543.8,256.0 539.8,256.0 L520.0,256.0 Z' fill='#c9c3f0'/>
+<circle cx='528.6' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='555.3' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='536.7' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='528.3' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='570.0' cy='250.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='254.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.08</text>
+<path d='M520.0,268.0 L573.7,268.0 Q577.7,268.0 577.7,272.0 L577.7,276.0 Q577.7,280.0 573.7,280.0 L520.0,280.0 Z' fill='#c9c3f0'/>
+<circle cx='562.9' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='590.6' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='570.0' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='561.7' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<circle cx='603.3' cy='274.0' r='2.6' fill='#0b0b0b' stroke='#ffffff' stroke-width='0.8'/>
+<text x='826.0' y='278.0' font-size='9' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.19</text>
+<text x='16.0' y='354.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Bars: mean over seeds; dots: individual seeds.  † POST-HOC, not pre-specified: Boerlijst, Nowak &amp; Sigmund (1997) strategies,</text>
+<text x='16.0' y='367.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>implemented from the paper's definitions (paper/posthoc/boerlijst_compare.py). All other rows are locked v6/v7 candidates.</text>
+</svg>

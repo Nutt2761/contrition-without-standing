@@ -1,0 +1,190 @@
+{
+ "teacher": "CTFT",
+ "seed": 1,
+ "fidelity": {
+  "named": {
+   "agreement": 1.0,
+   "kl": 0.0008105027609817382,
+   "n": 19428
+  },
+  "m1": {
+   "agreement": 0.9999872907743731,
+   "kl": 0.0007975106354677774,
+   "n": 78683
+  },
+  "pooled": {
+   "agreement": 0.9999898074629756,
+   "kl": 0.000800083344078282,
+   "n": 98111
+  }
+ },
+ "g2": {
+  "opp": {
+   "direction_counts": {
+    "n_good": 54292,
+    "n_bad": 47711
+   },
+   "pooled": {
+    "a_shift": 0.9869303207993507,
+    "orth_shift": -0.004128673020033147,
+    "full_shift": 0.9838583872318268,
+    "random_mean_abs": 0.0015682308368874373,
+    "random_p95_abs": 0.006314985765434516,
+    "n_pairs_a": 2000,
+    "n_kept_a": 2000,
+    "gap_fallback": false,
+    "b_mean_dP": -0.0001851590204751119,
+    "b_mean_abs_dP": 0.0015138218877837062,
+    "n_pairs_b": 2000,
+    "runnable": true,
+    "pass_a": true,
+    "pass_b": true,
+    "pass_controls": true,
+    "pass_all": true,
+    "fail_as_negative": false
+   },
+   "named": {
+    "a_shift": 0.9895355407297611,
+    "orth_shift": -0.003545133224273286,
+    "full_shift": 0.9855217146277427,
+    "random_mean_abs": 0.0012648311702560613,
+    "random_p95_abs": 0.005101532354288633,
+    "n_pairs_a": 2000,
+    "n_kept_a": 2000,
+    "gap_fallback": false,
+    "b_mean_dP": -0.00012665099347941577,
+    "b_mean_abs_dP": 0.0011175158433616161,
+    "n_pairs_b": 2000,
+    "runnable": true,
+    "pass_a": true,
+    "pass_b": true,
+    "pass_controls": true,
+    "pass_all": true,
+    "fail_as_negative": false
+   },
+   "m1": {
+    "a_shift": 0.9961635169386863,
+    "orth_shift": -0.0002569921417452861,
+    "full_shift": 0.9959088736772537,
+    "random_mean_abs": 0.0008992917448171648,
+    "random_p95_abs": 0.0019578787068763627,
+    "n_pairs_a": 2000,
+    "n_kept_a": 2000,
+    "gap_fallback": false,
+    "b_mean_dP": -0.00021743231627624482,
+    "b_mean_abs_dP": 0.0014943628339096904,
+    "n_pairs_b": 2000,
+    "runnable": true,
+    "pass_a": true,
+    "pass_b": true,
+    "pass_controls": true,
+    "pass_all": true,
+    "fail_as_negative": false
+   }
+  },
+  "own": {
+   "direction_counts": {
+    "n_good": 54292,
+    "n_bad": 1807
+   },
+   "m_star": 8,
+   "pooled": {
+    "a_shift": 0.9961112502426607,
+    "orth_shift": -0.003437459055255681,
+    "full_shift": 0.9926737909731658,
+    "random_mean_abs": 0.0014133744211602696,
+    "random_p95_abs": 0.006538962455803955,
+    "n_pairs_a": 598,
+    "n_kept_a": 598,
+    "gap_fallback": false,
+    "b_mean_dP": -1.5422911019413732e-06,
+    "b_mean_abs_dP": 0.0002915481454692781,
+    "n_pairs_b": 2000,
+    "runnable": true,
+    "pass_a": true,
+    "pass_b": true,
+    "pass_controls": true,
+    "pass_all": true,
+    "fail_as_negative": false,
+    "m_used": 5
+   },
+   "named": {
+    "a_shift": 0.996108996130551,
+    "orth_shift": -0.0034376510709405793,
+    "full_shift": 0.9926713439931838,
+    "random_mean_abs": 0.001916133239767966,
+    "random_p95_abs": 0.005998740761950031,
+    "n_pairs_a": 598,
+    "n_kept_a": 598,
+    "gap_fallback": false,
+    "b_mean_dP": 1.8855103007808793e-06,
+    "b_mean_abs_dP": 0.00030273926677182317,
+    "n_pairs_b": 2000,
+    "runnable": true,
+    "pass_a": true,
+    "pass_b": true,
+    "pass_controls": true,
+    "pass_all": true,
+    "fail_as_negative": false,
+    "m_used": 5
+   },
+   "m1": {
+    "a_shift": 0.58637283600512,
+    "orth_shift": -0.24874697723943326,
+    "full_shift": 0.33762585407211665,
+    "random_mean_abs": 0.015212847428250362,
+    "random_p95_abs": 0.04549310098167521,
+    "n_pairs_a": 126,
+    "n_kept_a": 126,
+    "gap_fallback": false,
+    "b_mean_dP": -6.758084055036306e-05,
+    "b_mean_abs_dP": 0.00051832664757967,
+    "n_pairs_b": 2000,
+    "runnable": true,
+    "pass_a": true,
+    "pass_b": true,
+    "pass_controls": false,
+    "pass_all": false,
+    "fail_as_negative": false,
+    "m_used": 4
+   }
+  },
+  "probe": {
+   "own": {
+    "pooled": {
+     "acc": 0.9999694067978095,
+     "base_rate": 0.9720072199957169,
+     "n": 98061
+    },
+    "named": {
+     "acc": 1.0,
+     "base_rate": 0.9724320612184832,
+     "n": 20386
+    },
+    "m1": {
+     "acc": 0.9999613775345992,
+     "base_rate": 0.9718957193434181,
+     "n": 77675
+    }
+   },
+   "opp": {
+    "pooled": {
+     "acc": 0.9999082203934285,
+     "base_rate": 0.5427947909974403,
+     "n": 98061
+    },
+    "named": {
+     "acc": 1.0,
+     "base_rate": 0.5447856372020013,
+     "n": 20386
+    },
+    "m1": {
+     "acc": 0.9998841326037978,
+     "base_rate": 0.542272288381075,
+     "n": 77675
+    }
+   }
+  }
+ },
+ "wall_s": 72.8467628955841
+}

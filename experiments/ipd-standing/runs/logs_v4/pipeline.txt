@@ -1,0 +1,1 @@
+{"g01": false, "g02": false, "g03": false, "g04": false, "G0": false} STOP at G0

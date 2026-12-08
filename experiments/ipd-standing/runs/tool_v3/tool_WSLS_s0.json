@@ -1,0 +1,108 @@
+{
+ "net": "WSLS",
+ "seed": 0,
+ "g1": {
+  "p_err": 0.00046046104398556054,
+  "p_ret": 0.0004113066243007779,
+  "diff": 4.9154419684782624e-05,
+  "pass_": false
+ },
+ "g2": {
+  "opp": {
+   "test": "opp",
+   "m_used": null,
+   "evaluable": false,
+   "tried": [
+    {
+     "m": 2,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 1,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    }
+   ],
+   "no_standing": true,
+   "pass": false,
+   "direction_counts": {
+    "n_good": 39540,
+    "n_bad": 27442
+   }
+  },
+  "own": {
+   "test": "own",
+   "m_used": null,
+   "evaluable": false,
+   "tried": [
+    {
+     "m": 8,
+     "n_cand": 28,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 7,
+     "n_cand": 78,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 6,
+     "n_cand": 292,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 5,
+     "n_cand": 1291,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 4,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 3,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 2,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 1,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    }
+   ],
+   "no_standing": true,
+   "pass": false,
+   "direction_counts": {
+    "n_good": 39540,
+    "n_bad": 29504
+   }
+  }
+ }
+}

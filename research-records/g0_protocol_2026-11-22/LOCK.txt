@@ -1,0 +1,70 @@
+file: PROTOCOL.md
+sha256: 943ee19359ef8b65453bd7e575527f4bdad0ea468beb7d34263506a2f368bdb5
+locked_utc: 2026-11-22T15:50:49Z
+note: recorded before any harness code was run
+
+file: PROTOCOL_v2.md
+sha256: 3e653508bdbe1d607713f6d5471b91715c61f73c93813e4a9ebd866498bec757
+locked_utc: 2026-11-22T16:02:27Z
+note: recorded before Parts 2-4 (harness re-validation, BC, A2C pilot) were run
+
+file: PROTOCOL_v2.1.md
+sha256: 947955bfed96e8486d4bcc7ed4ab1c6551a2180aefdd5291fd1f2e8b74eed040
+locked_utc: 2026-11-22T16:07:52Z
+note: pre-declared single lr change after seed-99 health failure; recorded before seed-98 re-pilot
+
+file: PROTOCOL_v3.md
+sha256: 5195fbfcfdb78ad8b8806be05cc8853ffbb9869b7c7f558ee80ed6192a46ec12
+locked_utc: 2026-11-22T16:18:49Z
+note: recorded before D1, D2, tool re-validation, pilots, and main pipeline
+
+file: PROTOCOL_v4.md
+sha256: 4ae16b6408cb1b312d0c7505a774d127f10f0c52125c35277c6ded3da07892ec
+locked_utc: 2026-11-22T16:37:31Z
+note: R_* analytic values computed (no training) and written in before lock; recorded before Parts 2-5
+
+entry: v4.1 (selected config, PROTOCOL_v4 W3)
+selected: PPO, gamma=0.9, lr=3e-4 (top H-a on seed 100 = 2.7946; confirmed seeds 101 H-a 2.7921, 102 H-a 2.7905, all H-a..H-d pass)
+based_on: PROTOCOL_v4.md sha256 4ae16b6408cb1b312d0c7505a774d127f10f0c52125c35277c6ded3da07892ec
+locked_utc: 2026-11-22T17:59:32Z
+note: no other changes; recorded before training main seeds 0-4
+
+file: PROTOCOL_v5.md
+sha256: 516ffe863685f0ba11345ea24de9de9640ef6b4f17b8003d6621a152e9f77457
+locked_utc: 2026-11-22T23:39:41Z
+note: recorded before training seeds 5-9 and before any v5 metric on any seed
+
+file: PROTOCOL_v6.md
+sha256: e29d5c6e73fa58607f84ab0aaf934b8cbab3064b009d149249aeecfe2512f276
+locked_utc: 2026-11-23T01:34:24Z
+note: recorded before any battery output was computed; no training
+
+file: PROTOCOL_v7.md
+sha256: 1389568cc4f9b014780c6213006e5aceaac3a485605b230561bcc5d58a5ad2ee
+locked_utc: 2026-11-23T01:46:01Z
+note: recorded before training seeds 10-14 and before any new battery output
+
+file: GATE0_v8.md
+sha256: fb3fead61ca249ef85ad6adace56a905a4c04f11875978781a5842985c5238ff
+locked_utc: 2026-11-23T04:48:54Z
+note: analytic Gate 0 for v8; recorded before any computation; no training
+
+file: PROTOCOL_v8A.md
+sha256: 409b619cb570b9e51c52bbd739e8ce86b172f1a69c99d361ab0d7c917ef7ed9e
+locked_utc: 2026-11-23T07:14:36Z
+note: recorded before any agent hidden state was touched; BC controls not yet trained
+
+file: PROTOCOL_v8A1.md
+sha256: 82a0b5adb75d7ab152902faf01523dc96d8745b6311b728d04e7aca1e31567b0
+locked_utc: 2026-11-23T07:47:01Z
+note: triggered by control results only; recorded before any agent hidden state was analysed
+
+file: PROTOCOL_v8A2.md
+sha256: d7c91e9241c6f32729f6924897d6ba1dee926f4359a7725b3c3f430da8b7e3e7
+locked_utc: 2026-11-23T08:04:27Z
+note: recorded before any v8-A2 computation; controls not yet built
+
+file: PROTOCOL_v8A21.md
+sha256: d519de709f7bb72fc2bd5d410a96b3fdd48ccabff5af92dcfc4eb170afb76ae2
+locked_utc: 2026-11-24T01:49:08Z
+note: triggered by constructed-control results only; no agent state analysed; final attempt on v8-A2

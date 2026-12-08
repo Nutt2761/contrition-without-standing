@@ -1,0 +1,108 @@
+{
+ "net": "GTFT",
+ "seed": 0,
+ "g1": {
+  "p_err": 0.3341534435749054,
+  "p_ret": 0.3326452970504761,
+  "diff": 0.0015081465244293213,
+  "pass_": false
+ },
+ "g2": {
+  "opp": {
+   "test": "opp",
+   "m_used": null,
+   "evaluable": false,
+   "tried": [
+    {
+     "m": 2,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 1,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    }
+   ],
+   "no_standing": true,
+   "pass": false,
+   "direction_counts": {
+    "n_good": 55818,
+    "n_bad": 40441
+   }
+  },
+  "own": {
+   "test": "own",
+   "m_used": null,
+   "evaluable": false,
+   "tried": [
+    {
+     "m": 8,
+     "n_cand": 52,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 7,
+     "n_cand": 212,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 6,
+     "n_cand": 1052,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 5,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 4,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 3,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 2,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    },
+    {
+     "m": 1,
+     "n_cand": 2000,
+     "n_gap": 0,
+     "div_donor": 0,
+     "div_rec": 0
+    }
+   ],
+   "no_standing": true,
+   "pass": false,
+   "direction_counts": {
+    "n_good": 55818,
+    "n_bad": 3574
+   }
+  }
+ }
+}

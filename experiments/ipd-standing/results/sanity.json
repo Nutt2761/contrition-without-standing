@@ -1,0 +1,840 @@
+{
+ "CTFT": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g01_TFT": 0.6937784643781474,
+    "g01_TF2T": 0.9697854993691158,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019066666666666666,
+    "pass_g01": false,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true
+   },
+   {
+    "seed": 1,
+    "g01_TFT": 0.6673051643192488,
+    "g01_TF2T": 0.9707422631516541,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019333333333333334,
+    "pass_g01": false,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true
+   },
+   {
+    "seed": 2,
+    "g01_TFT": 0.6772018037431661,
+    "g01_TF2T": 0.9698867281379562,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.021355555555555555,
+    "pass_g01": false,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true
+   },
+   {
+    "seed": 3,
+    "g01_TFT": 0.6750419918980338,
+    "g01_TF2T": 0.968665026544089,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019666666666666666,
+    "pass_g01": false,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true
+   },
+   {
+    "seed": 4,
+    "g01_TFT": 0.6836213649027831,
+    "g01_TF2T": 0.9702516233766234,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019422222222222223,
+    "pass_g01": false,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": true
+   }
+  ],
+  "summary": {
+   "g01": false,
+   "g02": true,
+   "g03": true,
+   "g04": true,
+   "G0": false,
+   "G1": true
+  },
+  "probe": {
+   "p_err": 1.0,
+   "p_ret": 0.0,
+   "diff": 1.0,
+   "pass_": true
+  },
+  "memk": [
+   {
+    "k": 1,
+    "gap_per_decision": 0.04930910197662181,
+    "ll_policy": -0.19766967700511168,
+    "ll_memk": -0.24697877898173348,
+    "n_eval": 119788,
+    "fitted": {
+     "S": 0.952,
+     "DD": 0.09,
+     "DC": 0.951,
+     "CD": 0.091,
+     "CC": 0.949
+    }
+   },
+   {
+    "k": 2,
+    "gap_per_decision": 0.019654990978046478,
+    "ll_policy": -0.19766967700511168,
+    "ll_memk": -0.21732466798315817,
+    "n_eval": 119788,
+    "fitted": {
+     "SS": 0.952,
+     "SDD": 1.0,
+     "SDC": 1.0,
+     "SCD": 0.045,
+     "SCC": 0.949,
+     "DDDD": 0.051,
+     "DDDC": 0.951,
+     "DDCD": 0.366,
+     "DDCC": 0.948,
+     "DCDD": 0.95,
+     "DCDC": 0.965,
+     "DCCD": 0.103,
+     "DCCC": 0.95,
+     "CDDD": 0.054,
+     "CDDC": 0.949,
+     "CDCD": 0.047,
+     "CDCC": 0.948,
+     "CCDD": 0.949,
+     "CCDC": 0.953,
+     "CCCD": 0.05,
+     "CCCC": 0.949
+    }
+   }
+  ],
+  "freq": {
+   "err_per_1000": 7.670191417104045,
+   "ret_per_1000": 47.99899660389009,
+   "n_err": 795,
+   "n_ret": 4975,
+   "rounds": 103648
+  },
+  "expected": {
+   "g01": true,
+   "g02": true,
+   "g03": true,
+   "g04": true,
+   "G0": true,
+   "G1": true
+  },
+  "mismatches": {
+   "g01": [
+    false,
+    true
+   ],
+   "G0": [
+    false,
+    true
+   ]
+  }
+ },
+ "WSLS": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g01_TFT": 0.4592420199426198,
+    "g01_TF2T": 0.49979617587110553,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.49504444444444445,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false
+   },
+   {
+    "seed": 1,
+    "g01_TFT": 0.4525070422535211,
+    "g01_TF2T": 0.5056025453539386,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.4936,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false
+   },
+   {
+    "seed": 2,
+    "g01_TFT": 0.4470449738616864,
+    "g01_TF2T": 0.4677084230986509,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.49464444444444444,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false
+   },
+   {
+    "seed": 3,
+    "g01_TFT": 0.4513684418535718,
+    "g01_TF2T": 0.4968376179045608,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.4952,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false
+   },
+   {
+    "seed": 4,
+    "g01_TFT": 0.4433703163885501,
+    "g01_TF2T": 0.49908685064935066,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 0.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.49475555555555556,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": true,
+    "pass_g04": false
+   }
+  ],
+  "summary": {
+   "g01": false,
+   "g02": false,
+   "g03": true,
+   "g04": false,
+   "G0": false,
+   "G1": false
+  },
+  "probe": {
+   "p_err": 0.0,
+   "p_ret": 0.0,
+   "diff": 0.0,
+   "pass_": false
+  },
+  "memk": [
+   {
+    "k": 1,
+    "gap_per_decision": 1.2402015798599568e-05,
+    "ll_policy": -0.19766967700511168,
+    "ll_memk": -0.19768207902091028,
+    "n_eval": 119788,
+    "fitted": {
+     "S": 0.952,
+     "DD": 0.95,
+     "DC": 0.05,
+     "CD": 0.05,
+     "CC": 0.949
+    }
+   },
+   {
+    "k": 2,
+    "gap_per_decision": 0.000286721084966849,
+    "ll_policy": -0.19766967700511168,
+    "ll_memk": -0.19795639809007853,
+    "n_eval": 119788,
+    "fitted": {
+     "SS": 0.952,
+     "SDD": 1.0,
+     "SDC": 0.0,
+     "SCD": 0.045,
+     "SCC": 0.949,
+     "DDDD": 0.944,
+     "DDDC": 0.052,
+     "DDCD": 0.051,
+     "DDCC": 0.95,
+     "DCDD": 0.951,
+     "DCDC": 0.05,
+     "DCCD": 0.035,
+     "DCCC": 0.957,
+     "CDDD": 0.951,
+     "CDDC": 0.05,
+     "CDCD": 0.059,
+     "CDCC": 0.953,
+     "CCDD": 0.939,
+     "CCDC": 0.05,
+     "CCCD": 0.049,
+     "CCCC": 0.949
+    }
+   }
+  ],
+  "freq": {
+   "err_per_1000": 0.4534578573633838,
+   "ret_per_1000": 2.9523000926211793,
+   "n_err": 47,
+   "n_ret": 306,
+   "rounds": 103648
+  },
+  "expected": {
+   "G1": false
+  },
+  "mismatches": {}
+ },
+ "TFT": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g01_TFT": 0.45260116766647274,
+    "g01_TF2T": 0.9689896146753373,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.0188,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true
+   },
+   {
+    "seed": 1,
+    "g01_TFT": 0.4495774647887324,
+    "g01_TF2T": 0.9701098770799573,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019133333333333332,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true
+   },
+   {
+    "seed": 2,
+    "g01_TFT": 0.4673969432140149,
+    "g01_TF2T": 0.9690728559254684,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.021155555555555556,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true
+   },
+   {
+    "seed": 3,
+    "g01_TFT": 0.45652603497678096,
+    "g01_TF2T": 0.9676988814629628,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.01951111111111111,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true
+   },
+   {
+    "seed": 4,
+    "g01_TFT": 0.46295249709985425,
+    "g01_TF2T": 0.9697747564935065,
+    "g02_TFT": 0.0,
+    "g02_TF2T": 1.0,
+    "g03": 0.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 1.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.019133333333333332,
+    "pass_g01": false,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": true
+   }
+  ],
+  "summary": {
+   "g01": false,
+   "g02": false,
+   "g03": false,
+   "g04": true,
+   "G0": false,
+   "G1": false
+  },
+  "probe": {
+   "p_err": 0.0,
+   "p_ret": 0.0,
+   "diff": 0.0,
+   "pass_": false
+  },
+  "memk": [
+   {
+    "k": 1,
+    "gap_per_decision": 1.744447788467849e-05,
+    "ll_policy": -0.19766967700511168,
+    "ll_memk": -0.19768712148299636,
+    "n_eval": 119788,
+    "fitted": {
+     "S": 0.952,
+     "DD": 0.051,
+     "DC": 0.951,
+     "CD": 0.049,
+     "CC": 0.949
+    }
+   },
+   {
+    "k": 2,
+    "gap_per_decision": 0.00026274980263531233,
+    "ll_policy": -0.19766967700511168,
+    "ll_memk": -0.19793242680774698,
+    "n_eval": 119788,
+    "fitted": {
+     "SS": 0.952,
+     "SDD": 0.0,
+     "SDC": 1.0,
+     "SCD": 0.045,
+     "SCC": 0.949,
+     "DDDD": 0.05,
+     "DDDC": 0.951,
+     "DDCD": 0.054,
+     "DDCC": 0.951,
+     "DCDD": 0.052,
+     "DCDC": 0.965,
+     "DCCD": 0.05,
+     "DCCC": 0.949,
+     "CDDD": 0.052,
+     "CDDC": 0.95,
+     "CDCD": 0.048,
+     "CDCC": 0.941,
+     "CCDD": 0.053,
+     "CCDC": 0.954,
+     "CCCD": 0.049,
+     "CCCC": 0.949
+    }
+   }
+  ],
+  "freq": {
+   "err_per_1000": 5.904600185242359,
+   "ret_per_1000": 57.010265514047546,
+   "n_err": 612,
+   "n_ret": 5909,
+   "rounds": 103648
+  },
+  "expected": {
+   "g02": false,
+   "g03": false
+  },
+  "mismatches": {}
+ },
+ "GTFT": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g01_TFT": 0.9047910438777762,
+    "g01_TF2T": 0.9726196253518393,
+    "g02_TFT": 0.525,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.3400666666666667,
+    "pass_g01": true,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false
+   },
+   {
+    "seed": 1,
+    "g01_TFT": 0.9090328638497652,
+    "g01_TF2T": 0.9738547883482866,
+    "g02_TFT": 0.585,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.34182222222222225,
+    "pass_g01": true,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false
+   },
+   {
+    "seed": 2,
+    "g01_TFT": 0.9084460672812164,
+    "g01_TF2T": 0.9726921935292372,
+    "g02_TFT": 0.554,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.3436,
+    "pass_g01": true,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false
+   },
+   {
+    "seed": 3,
+    "g01_TFT": 0.9057701808121728,
+    "g01_TF2T": 0.9716033028217412,
+    "g02_TFT": 0.564,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.34253333333333336,
+    "pass_g01": true,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false
+   },
+   {
+    "seed": 4,
+    "g01_TFT": 0.9054701210624945,
+    "g01_TF2T": 0.9731128246753247,
+    "g02_TFT": 0.603,
+    "g02_TF2T": 1.0,
+    "g03": 0.3333333333333333,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.6666666666666665,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.3455111111111111,
+    "pass_g01": true,
+    "pass_g02": false,
+    "pass_g03": false,
+    "pass_g04": false
+   }
+  ],
+  "summary": {
+   "g01": true,
+   "g02": false,
+   "g03": false,
+   "g04": false,
+   "G0": false,
+   "G1": false
+  },
+  "probe": {
+   "p_err": 0.33333333333333337,
+   "p_ret": 0.33333333333333337,
+   "diff": 0.0,
+   "pass_": false
+  },
+  "memk": [
+   {
+    "k": 1,
+    "gap_per_decision": 1.1178973141208607e-05,
+    "ll_policy": -0.4015745089038692,
+    "ll_memk": -0.4015856878770104,
+    "n_eval": 119788,
+    "fitted": {
+     "S": 0.952,
+     "DD": 0.355,
+     "DC": 0.951,
+     "CD": 0.353,
+     "CC": 0.949
+    }
+   },
+   {
+    "k": 2,
+    "gap_per_decision": 0.0003498723416241837,
+    "ll_policy": -0.4015745089038692,
+    "ll_memk": -0.4019243812454934,
+    "n_eval": 119788,
+    "fitted": {
+     "SS": 0.952,
+     "SDD": 0.348,
+     "SDC": 1.0,
+     "SCD": 0.35,
+     "SCC": 0.949,
+     "DDDD": 0.362,
+     "DDDC": 0.949,
+     "DDCD": 0.367,
+     "DDCC": 0.958,
+     "DCDD": 0.354,
+     "DCDC": 0.971,
+     "DCCD": 0.348,
+     "DCCC": 0.948,
+     "CDDD": 0.35,
+     "CDDC": 0.951,
+     "CDCD": 0.351,
+     "CDCC": 0.95,
+     "CCDD": 0.362,
+     "CCDC": 0.952,
+     "CCCD": 0.352,
+     "CCCC": 0.949
+    }
+   }
+  ],
+  "freq": {
+   "err_per_1000": 9.937480703920963,
+   "ret_per_1000": 39.39294535350417,
+   "n_err": 1030,
+   "n_ret": 4083,
+   "rounds": 103648
+  },
+  "expected": {},
+  "mismatches": {}
+ },
+ "ALLC": {
+  "per_seed": [
+   {
+    "seed": 0,
+    "g01_TFT": 0.9698653772846739,
+    "g01_TF2T": 0.9798311171503445,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9907333333333334,
+    "pass_g01": true,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false
+   },
+   {
+    "seed": 1,
+    "g01_TFT": 0.9707793427230047,
+    "g01_TF2T": 0.9803861507450299,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9901111111111112,
+    "pass_g01": true,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false
+   },
+   {
+    "seed": 2,
+    "g01_TFT": 0.970838820383894,
+    "g01_TF2T": 0.9797202194582484,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9894222222222222,
+    "pass_g01": true,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false
+   },
+   {
+    "seed": 3,
+    "g01_TFT": 0.9710008892401937,
+    "g01_TF2T": 0.9788045697666311,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9904,
+    "pass_g01": true,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false
+   },
+   {
+    "seed": 4,
+    "g01_TFT": 0.9716033592115569,
+    "g01_TF2T": 0.9797179383116883,
+    "g02_TFT": 1.0,
+    "g02_TF2T": 1.0,
+    "g03": 1.0,
+    "g03_n": 1000,
+    "warm_fail_TFT": 0,
+    "warm_fail_TF2T": 0,
+    "g04_pd": 0.0,
+    "g04_n_valid": 1000,
+    "g04_alld": 0.9906444444444444,
+    "pass_g01": true,
+    "pass_g02": true,
+    "pass_g03": true,
+    "pass_g04": false
+   }
+  ],
+  "summary": {
+   "g01": true,
+   "g02": true,
+   "g03": true,
+   "g04": false,
+   "G0": false,
+   "G1": false
+  },
+  "probe": {
+   "p_err": 1.0,
+   "p_ret": 1.0,
+   "diff": 0.0,
+   "pass_": false
+  },
+  "memk": [
+   {
+    "k": 1,
+    "gap_per_decision": 2.2586689704592812e-05,
+    "ll_policy": -0.19766967700511168,
+    "ll_memk": -0.19769226369481627,
+    "n_eval": 119788,
+    "fitted": {
+     "S": 0.952,
+     "DD": 0.95,
+     "DC": 0.952,
+     "CD": 0.951,
+     "CC": 0.949
+    }
+   },
+   {
+    "k": 2,
+    "gap_per_decision": 0.0003057768728150146,
+    "ll_policy": -0.19766967700511168,
+    "ll_memk": -0.1979754538779267,
+    "n_eval": 119788,
+    "fitted": {
+     "SS": 0.952,
+     "SDD": 1.0,
+     "SDC": 1.0,
+     "SCD": 0.955,
+     "SCC": 0.949,
+     "DDDD": 0.927,
+     "DDDC": 0.952,
+     "DDCD": 0.947,
+     "DDCC": 0.948,
+     "DCDD": 0.927,
+     "DCDC": 0.981,
+     "DCCD": 0.95,
+     "DCCC": 0.948,
+     "CDDD": 0.956,
+     "CDDC": 0.941,
+     "CDCD": 0.951,
+     "CDCC": 0.951,
+     "CCDD": 0.944,
+     "CCDC": 0.955,
+     "CCCD": 0.95,
+     "CCCC": 0.948
+    }
+   }
+  ],
+  "freq": {
+   "err_per_1000": 13.71951219512195,
+   "ret_per_1000": 0.0,
+   "n_err": 1422,
+   "n_ret": 0,
+   "rounds": 103648
+  },
+  "expected": {
+   "g04": false
+  },
+  "mismatches": {}
+ }
+}

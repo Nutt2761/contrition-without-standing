@@ -1,0 +1,30 @@
+{
+ "m3_agreement_with_ctft": 0.9993350460933959,
+ "fidelity_heldout": {
+  "overall": 1.0,
+  "n_steps": 102384,
+  "n_disagree": 286,
+  "on_disagree_vs_M3": 1.0,
+  "on_disagree_vs_CTFT": 0.0
+ },
+ "g2_own_m": 1,
+ "g2_own_pairs": 1545,
+ "frac_m3_eq_ctft_donor": 1.0,
+ "frac_m3_eq_ctft_recipient": 1.0,
+ "frac_m3_predicts_difference": 1.0,
+ "frac_ctft_predicts_difference": 1.0,
+ "example_pairs": [
+  [
+   "DC DD CD DC",
+   "CD CD DC DC"
+  ],
+  [
+   "DD DC CD DC",
+   "CD DD DC DC"
+  ],
+  [
+   "CD DD DD DC",
+   "CD DD DC DC"
+  ]
+ ]
+}

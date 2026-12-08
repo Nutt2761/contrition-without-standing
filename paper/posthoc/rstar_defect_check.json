@@ -1,0 +1,38 @@
+{
+ "label": "POST-HOC",
+ "n_Dstar": 42,
+ "Dstar_where_Rstar_cooperates": 42,
+ "n_Rstar_defect_suffixes": 43,
+ "per_seed": {
+  "10": {
+   "allC_agree_nat": 0.8615916955017301,
+   "n_Rstar_defect_nat": 27,
+   "agent_defects_on_Rstar_defect_nat": 1.0,
+   "mean_PC_on_Rstar_defect_nat": 0.019022268939924186
+  },
+  "11": {
+   "allC_agree_nat": 0.8790035587188612,
+   "n_Rstar_defect_nat": 23,
+   "agent_defects_on_Rstar_defect_nat": 1.0,
+   "mean_PC_on_Rstar_defect_nat": 0.07506957296290595
+  },
+  "12": {
+   "allC_agree_nat": 0.8802816901408451,
+   "n_Rstar_defect_nat": 24,
+   "agent_defects_on_Rstar_defect_nat": 1.0,
+   "mean_PC_on_Rstar_defect_nat": 0.03375800976536766
+  },
+  "13": {
+   "allC_agree_nat": 0.9125874125874126,
+   "n_Rstar_defect_nat": 24,
+   "agent_defects_on_Rstar_defect_nat": 1.0,
+   "mean_PC_on_Rstar_defect_nat": 0.03617813107780724
+  },
+  "14": {
+   "allC_agree_nat": 0.8873239436619719,
+   "n_Rstar_defect_nat": 24,
+   "agent_defects_on_Rstar_defect_nat": 1.0,
+   "mean_PC_on_Rstar_defect_nat": 0.01352701645019503
+  }
+ }
+}

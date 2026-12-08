@@ -1,0 +1,59 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='620' height='340' viewBox='0 0 620 340'>
+<title>F5 P(C) after TFT vs ALLD contexts</title>
+<rect width='100%' height='100%' fill='#ffffff'/>
+<text x='16.0' y='24.0' font-size='12' fill='#0b0b0b' text-anchor='start' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>F5. Mean P(C) over all 340 battery suffixes, by warm-up context (seeds 10–14)</text>
+<text x='16.0' y='42.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>H_ctx(b), locked: TFT − ALLD ≥ 0.3 in ≥4/5 seeds → 0.775–0.855, 5/5.  WSLS context: 0/100 warm-ups completed (not evaluable).</text>
+<line x1='70.0' y1='264.0' x2='600.0' y2='264.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='64.0' y='268.0' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.00</text>
+<line x1='70.0' y1='214.5' x2='600.0' y2='214.5' stroke='#e4e3df' stroke-width='1'/>
+<text x='64.0' y='218.5' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.25</text>
+<line x1='70.0' y1='165.0' x2='600.0' y2='165.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='64.0' y='169.0' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.50</text>
+<line x1='70.0' y1='115.5' x2='600.0' y2='115.5' stroke='#e4e3df' stroke-width='1'/>
+<text x='64.0' y='119.5' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.75</text>
+<line x1='70.0' y1='66.0' x2='600.0' y2='66.0' stroke='#e4e3df' stroke-width='1'/>
+<text x='64.0' y='70.0' font-size='10' fill='#52514e' text-anchor='end' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>1.00</text>
+<text x='30.0' y='165.0' font-size='11' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif' transform='rotate(-90 30 165.0)'>mean P(C)</text>
+<path d='M99.0,264.0 L99.0,102.9 Q99.0,98.9 103.0,98.9 L143.0,98.9 Q147.0,98.9 147.0,102.9 L147.0,264.0 Z' fill='#2a78d6'/>
+<circle cx='109.0' cy='104.0' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='116.0' cy='98.7' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='123.0' cy='99.7' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='130.0' cy='92.8' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='137.0' cy='99.5' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<text x='123.0' y='90.9' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.81–0.86</text>
+<text x='123.0' y='280.0' font-size='10' fill='#0b0b0b' text-anchor='middle' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>TFT</text>
+<text x='123.0' y='294.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>drop 0–0%</text>
+<path d='M205.0,264.0 L205.0,102.9 Q205.0,98.9 209.0,98.9 L249.0,98.9 Q253.0,98.9 253.0,102.9 L253.0,264.0 Z' fill='#2a78d6'/>
+<circle cx='215.0' cy='104.2' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='222.0' cy='98.7' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='229.0' cy='99.7' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='236.0' cy='92.8' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='243.0' cy='99.3' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<text x='229.0' y='90.9' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.81–0.86</text>
+<text x='229.0' y='280.0' font-size='10' fill='#0b0b0b' text-anchor='middle' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>CTFT</text>
+<text x='229.0' y='294.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>drop 0–0%</text>
+<path d='M311.0,264.0 L311.0,106.2 Q311.0,102.2 315.0,102.2 L355.0,102.2 Q359.0,102.2 359.0,106.2 L359.0,264.0 Z' fill='#2a78d6'/>
+<circle cx='321.0' cy='105.3' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='328.0' cy='102.9' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='335.0' cy='101.5' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='342.0' cy='98.9' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='349.0' cy='102.4' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<text x='335.0' y='94.2' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.80–0.83</text>
+<text x='335.0' y='280.0' font-size='10' fill='#0b0b0b' text-anchor='middle' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>GTFT</text>
+<text x='335.0' y='294.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>drop 31–39%</text>
+<path d='M417.0,264.0 L417.0,262.1 Q417.0,260.2 418.9,260.2 L463.1,260.2 Q465.0,260.2 465.0,262.1 L465.0,264.0 Z' fill='#eb6834'/>
+<circle cx='427.0' cy='257.5' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='434.0' cy='264.0' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='441.0' cy='261.5' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='448.0' cy='262.0' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<circle cx='455.0' cy='256.0' r='3.2' fill='#0b0b0b' stroke='#ffffff' stroke-width='1'/>
+<text x='441.0' y='248.1' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>0.00–0.04</text>
+<text x='441.0' y='280.0' font-size='10' fill='#0b0b0b' text-anchor='middle' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>ALLD</text>
+<text x='441.0' y='294.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>drop 0–0%</text>
+<rect x='523.0' y='66.0' width='48.0' height='198.0' rx='4' fill='none' stroke='#8a8984' stroke-width='1' stroke-dasharray='4 3'/>
+<text x='547.0' y='165.0' font-size='10' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>n/a</text>
+<text x='547.0' y='280.0' font-size='10' fill='#0b0b0b' text-anchor='middle' font-weight='bold' font-family='Helvetica, Arial, sans-serif'>WSLS</text>
+<text x='547.0' y='294.0' font-size='9' fill='#52514e' text-anchor='middle' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>drop 100%</text>
+<line x1='70.0' y1='264.0' x2='600.0' y2='264.0' stroke='#52514e' stroke-width='1'/>
+<text x='16.0' y='326.0' font-size='9.5' fill='#52514e' text-anchor='start' font-weight='normal' font-family='Helvetica, Arial, sans-serif'>Reciprocator contexts end after 10 consecutive CC; ALLD context = 10 natural rounds. Agents' internal representation not tested.</text>
+</svg>
